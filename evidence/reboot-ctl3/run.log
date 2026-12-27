@@ -1,0 +1,17 @@
+   0.000s serial ShengXnuUsbDebug output /Users/mac/Downloads/sheng-build/cdc-logs/ctl3
+   1.919s fastboot boot rc=0: Finished. Total time: 1.894s
+  29.214s port /dev/cu.usbmodem2101
+  34.711s HELLO -> None
+  34.711s no valid HELLO reply: the transport may be inactive, or cdc-control=1 is missing; the capture continues
+  35.212s async SXNU1R bef547a9987328f3 00000000 HELLO OK session=bef547a9987328f3 last_seq=00000000 control=1 b57aa516
+  53.820s PING -> {'session': 13759983030233147635, 'seq': 1, 'verb': 'PING', 'status': 'OK', 'rest': 'rx=46 rxo=0 tx=0 poll=4583', 'tokens': ['rx=46', 'rxo=0', 'tx=0', 'poll=4583']}
+  66.870s PING -> {'session': 13759983030233147635, 'seq': 2, 'verb': 'PING', 'status': 'OK', 'rest': 'rx=46 rxo=0 tx=0 poll=6884', 'tokens': ['rx=46', 'rxo=0', 'tx=0', 'poll=6884']}
+  81.957s PING -> {'session': 13759983030233147635, 'seq': 3, 'verb': 'PING', 'status': 'OK', 'rest': 'rx=46 rxo=0 tx=0 poll=9548', 'tokens': ['rx=46', 'rxo=0', 'tx=0', 'poll=9548']}
+  97.038s PING -> {'session': 13759983030233147635, 'seq': 4, 'verb': 'PING', 'status': 'OK', 'rest': 'rx=46 rxo=0 tx=0 poll=12212', 'tokens': ['rx=46', 'rxo=0', 'tx=0', 'poll=12212']}
+ 112.113s PING -> {'session': 13759983030233147635, 'seq': 5, 'verb': 'PING', 'status': 'OK', 'rest': 'rx=46 rxo=0 tx=0 poll=14876', 'tokens': ['rx=46', 'rxo=0', 'tx=0', 'poll=14876']}
+ 127.193s PING -> {'session': 13759983030233147635, 'seq': 6, 'verb': 'PING', 'status': 'OK', 'rest': 'rx=46 rxo=0 tx=0 poll=17541', 'tokens': ['rx=46', 'rxo=0', 'tx=0', 'poll=17541']}
+ 142.270s PING -> {'session': 13759983030233147635, 'seq': 7, 'verb': 'PING', 'status': 'OK', 'rest': 'rx=46 rxo=0 tx=0 poll=20204', 'tokens': ['rx=46', 'rxo=0', 'tx=0', 'poll=20204']}
+ 154.843s window ended: 109036 bytes, log quiet for 78.4s, last PING {'session': 13759983030233147635, 'seq': 7, 'verb': 'PING', 'status': 'OK', 'rest': 'rx=46 rxo=0 tx=0 poll=20204', 'tokens': ['rx=46', 'rxo=0', 'tx=0', 'poll=20204']}
+ 154.959s REBOOT-FASTBOOT -> {'session': 13759983030233147635, 'seq': 8, 'verb': 'REBOOT-FASTBOOT', 'status': 'OK', 'rest': 'state=queued', 'tokens': ['state=queued']}
+ 160.102s fastboot returned: c9250ffb	 fastboot
+ 160.102s done: 0

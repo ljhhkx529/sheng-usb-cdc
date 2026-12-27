@@ -1,0 +1,15 @@
+{
+  "usb_serial": "ShengXnuUsbDebug",
+  "device": "/dev/cu.usbmodem2101",
+  "log": "/Users/mac/Downloads/sheng-build/cdc-logs/hw-ignition/run-f12/cdc.log",
+  "stamps": "/Users/mac/Downloads/sheng-build/cdc-logs/hw-ignition/run-f12/cdc.stamps",
+  "events": "/Users/mac/Downloads/sheng-build/cdc-logs/hw-ignition/run-f12/cdc.events",
+  "bytes": 138373,
+  "generations": 1,
+  "disconnects": 0,
+  "ending": "window-ended",
+  "opened": true,
+  "started": 1798347756.214689,
+  "seconds": 900.0007719993591,
+  "hardware_verified": false
+}

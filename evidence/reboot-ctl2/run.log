@@ -1,0 +1,10 @@
+31.955 port /dev/cu.usbmodem2101
+35.095 port open
+39.101 HELLO -> {'session': 10917829901085134225, 'seq': 0, 'verb': 'HELLO', 'status': 'OK', 'rest': 'session=9783ec732c514d91 last_seq=00000000 control=1', 'tokens': ['session=9783ec732c514d91', 'last_seq=00000000', 'control=1']}
+41.105 PING -> {'session': 10917829901085134225, 'seq': 1, 'verb': 'PING', 'status': 'OK', 'rest': 'rx=46 rxo=0 tx=0 poll=1649', 'tokens': ['rx=46', 'rxo=0', 'tx=0', 'poll=1649']}
+43.111 STATUS -> {'session': 10917829901085134225, 'seq': 2, 'verb': 'STATUS', 'status': 'OK', 'rest': 'usb=5 er=0 rx=48 rxo=0 tx=0 bp=0 bo=0 poll=2002 ev=1 gen=1 rej=0', 'tokens': ['usb=5', 'er=0', 'rx=48', 'rxo=0', 'tx=0', 'bp=0', 'bo=0', 'poll=2002', 'ev=1', 'gen=1', 'rej=0']}
+63.309 REBOOT-FASTBOOT -> {'session': 10917829901085134225, 'seq': 3, 'verb': 'REBOOT-FASTBOOT', 'status': 'OK', 'rest': 'state=queued', 'tokens': ['state=queued']}
+63.309 link gone at +0.11s
+68.439 fastboot: c9250ffb	 fastboot
+68.440 summary {"node": "/dev/cu.usbmodem2101", "hello": {"session": 10917829901085134225, "seq": 0, "verb": "HELLO", "status": "OK", "rest": "session=9783ec732c514d91 last_seq=00000000 control=1", "tokens": ["session=9783ec732c514d91", "last_seq=00000000", "control=1"]}, "status": {"session": 10917829901085134225, "seq": 2, "verb": "STATUS", "status": "OK", "rest": "usb=5 er=0 rx=48 rxo=0 tx=0 bp=0 bo=0 poll=2002 ev=1 gen=1 rej=0", "tokens": ["usb=5", "er=0", "rx=48", "rxo=0", "tx=0", "bp=0", "bo=0", "poll=2002", "ev=1", "gen=1", "rej=0"]}, "answer": {"session": 10917829901085134225, "seq": 3, "verb": "REBOOT-FASTBOOT", "status": "OK", "rest": "state=queued", "tokens": ["state=queued"]}, "accepted": true, "seconds_request_to_gone": 0.11, "seconds_request_to_fastboot": 5.24, "boot_to_request": 63.19, "bytes": 89286}
+68.440 done: 0

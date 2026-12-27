@@ -1,0 +1,49 @@
+{
+  "node": "/dev/cu.usbmodem2101",
+  "hello": {
+    "session": 13310483353166208713,
+    "seq": 0,
+    "verb": "HELLO",
+    "status": "OK",
+    "rest": "session=b8b856167638dec9 last_seq=00000000 control=1",
+    "tokens": [
+      "session=b8b856167638dec9",
+      "last_seq=00000000",
+      "control=1"
+    ]
+  },
+  "status": {
+    "session": 13310483353166208713,
+    "seq": 2,
+    "verb": "STATUS",
+    "status": "OK",
+    "rest": "usb=5 er=0 rx=48 rxo=0 tx=0 bp=0 bo=0 poll=1786 ev=1 gen=1 rej=0",
+    "tokens": [
+      "usb=5",
+      "er=0",
+      "rx=48",
+      "rxo=0",
+      "tx=0",
+      "bp=0",
+      "bo=0",
+      "poll=1786",
+      "ev=1",
+      "gen=1",
+      "rej=0"
+    ]
+  },
+  "answer": {
+    "session": 13310483353166208713,
+    "seq": 3,
+    "verb": "REBOOT-FASTBOOT",
+    "status": "OK",
+    "rest": "state=queued",
+    "tokens": [
+      "state=queued"
+    ]
+  },
+  "accepted": true,
+  "seconds_from_request_to_gone": 0.1,
+  "seconds_from_request_to_fastboot": 5.3,
+  "bytes": 57639
+}

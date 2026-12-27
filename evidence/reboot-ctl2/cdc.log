@@ -1,0 +1,2043 @@
+9991 microsec
+pmap_startup() 641205 page entries, 6081 of them excluded memory, 1 unused
+vm_page_bootstrap: 635124 free pages, 14155 wired pages
+VM bootstrap: 107 maps, 256 entries and 64 nodes available
+Enable all vm_debug options with boot-arg vm_debug=1
+[bp t=3 cpu=-1 s=10] kmem
+Maximum number of VM swap files: 5
+bsd_pageable            : 0xfffffff2c204c000 - 0xfffffff2c6354000 (67M)
+ipc_kernel_copy_map     : 0xfffffff2c6354000 - 0xfffffff2c6b54000 (8M)
+zones                   : 0xfffffff2c6b54000 - 0xfffffff6c6b54000 (16G)
+compressor              : 0xfffffff6c6b54000 - 0xfffffffa80dd0000 (14G)
+kmem_io                 : 0xfffffffa80dd0000 - 0xfffffffac0dd0000 (1024M)
+mb                      : 0xfffffffac0dd0000 - 0xfffffffac8dd0000 (128M)
+bufferhdr               : 0xfffffffac8dd0000 - 0xfffffffac93f8000 (6M)
+ipc_kernel_map          : 0xfffffffac93f8000 - 0xfffffffacb3f8000 (32M)
+gIOKitPageableFixed     : 0xfffffffacb3f8000 - 0xfffffffb2b3f8000 (1536M)
+zone_meta               : 0xfffffffb2b3f8000 - 0xfffffffb2e14c000 (45M)
+kmem_ptr_range_0        : 0xfffffffb2e14c000 - 0xfffffffb73fdc000 (1118M)
+kmem_data_private_range : 0xfffffffb73fdc000 - 0xfffffffbb9e6c000 (1118M)
+kmem_data_shared_range  : 0xfffffffbb9e6c000 - 0xfffffffbffcfc000 (1118M)
+vm: "vm_compressor_mode" is 4
+[bp t=3 cpu=-1 s=11] zalloc
+Unable to find vm tag  for btlog
+zone_init: map VM    0xfffffff2c6b54000:0xfffffff3604ec000 (2457M, 2457M usable)
+zone_init: map RO    0xfffffff3604ec000:0xfffffff393828000 (819M, 819M usable)
+zone_init: map GEN0  0xfffffff393828000:0xfffffff42d1c0000 (2457M, 2457M usable)
+zone_init: map GEN1  0xfffffff42d1c0000:0xfffffff4c6b58000 (2457M, 2457M usable)
+zone_init: map GEN2  0xfffffff4c6b58000:0xfffffff5604f0000 (2457M, 2457M usable)
+zone_init: map GEN3  0xfffffff5604f0000:0xfffffff5f9e88000 (2457M, 2457M usable)
+zone_init: map DATA  0xfffffff5f9e88000:0xfffffff6c6b54000 (3276M, 3276M usable)
+zone_init: metadata  0xfffffffb2b408000:0xfffffffb2c408000 (16M)
+zone_init: metabits  0xfffffffb2c408000:0xfffffffb2e13c000 (29M)
+zone_init: extra     0:0 (0B)
+VM bootstrap done: 105 maps, 232 entries and 60 nodes left
+IOKit IOMD setownership ENABLED
+[bp t=3 cpu=-1 s=12] atm_init
+ATM subsystem is initialized
+[bp t=3 cpu=-1 s=13] ktrace
+[bp t=3 cpu=-1 s=14] percpu
+[bp t=3 cpu=-1 s=15] sched
+standard timeslicing quantum is 10000 us
+standard background quantum is 2500 us
+Scheduler: Default of edge
+Setting scheduler priority decay band limit 18
+[processor_init] processor 1 belongs to processor set 0 of type 0
+[processor_init] processor 2 belongs to processor set 0 of type 0
+[processor_init] processor 3 belongs to processor set 1 of type 1
+[processor_init] processor 4 belongs to processor set 1 of type 1
+[processor_init] processor 5 belongs to processor set 1 of type 1
+[processor_init] processor 6 belongs to processor set 1 of type 1
+[processor_init] processor 7 belongs to processor set 1 of type 1
+[bp t=3 cpu=-1 s=16] event
+[bp t=3 cpu=-1 s=17] codesigning
+[bp t=3 cpu=-1 s=18] oslog
+Log queues configured: slot count: 72, per-slot size: 32768, total size: 2359296
+Firehose configured: 16 chunks, 8 io pages
+Long logs support configured: size: 16384
+OSLog stream configured: stream: 8192 bytes, cache: 2112 bytes
+OSLog stream verification: 0
+[bp t=3 cpu=-1 s=19] trap_telemetry_init
+[trap_telemetry] trap_telemetry_init
+[bp t=3 cpu=-1 s=20] console_init
+[bp t=3 cpu=-1 s=21] stackshot_init
+[bp t=3 cpu=-1 s=22] mac_policy_init
+[bp t=3 cpu=-1 s=23] mach_ipc
+mig_table_max_displ = 90 mach_kobj_count = 381
+BANK subsystem is initialized
+[bp t=3 cpu=-1 s=24] PMAP_ACTIVATE_KERNEL
+[bp t=3 cpu=-1 s=25] mapping_free_prime
+[bp t=3 cpu=-1 s=26] machine_init
+debug_log_init: Error!! gPanicBase is still not initialized
+[bp t=3 cpu=-1 s=27] thread_machine_init_template
+[bp t=3 cpu=-1 s=28] clock_init
+[bp t=3 cpu=-1 s=29] thread_group_init
+[bp t=3 cpu=-1 s=30] coalitions_init
+[bp t=3 cpu=-1 s=31] code_signing_init
+[bp t=3 cpu=-1 s=32] task_init
+[bp t=3 cpu=-1 s=33] thread_init
+[bp t=4 cpu=-1 s=34] restartable_init
+[bp t=4 cpu=-1 s=35] workq_init
+[bp t=4 cpu=-1 s=36] turnstiles_init
+[bp t=4 cpu=-1 s=37] page_worker_init
+[bp t=4 cpu=-1 s=38] mach_init_activity_id
+[bp t=4 cpu=-1 s=39] exception_init
+[bp t=4 cpu=-1 s=40] sfi_init
+[bp t=4 cpu=-1 s=41] kernel_thread_create
+[bp t=4 cpu=-1 s=42] load_context - done
+[bp t=4 cpu=-1 s=43] idle_thread_create
+[bp t=4 cpu=-1 s=44] sched_startup
+[bp t=4 cpu=-1 s=45] thread_daemon_init
+[bp t=4 cpu=-1 s=46] thread_call
+sheng recovery deadline: deadline: 300s armed for fastboot
+[bp t=4 cpu=-1 s=47] deadline: 300s armed for fastboot
+[bp t=4 cpu=-1 s=48] thread_bind
+suspend_cluster_powerdown_locked>calling sched_update_powered_cores to suspend powerdown
+[bp t=4 cpu=-1 s=49] mapping_adjust
+[bp t=4 cpu=-1 s=50] clock_service_create
+[bp t=4 cpu=0 s=51] monitor continuous: deadlines warn only; OS remains running
+[bp t=4 cpu=0 s=52] kdp_init
+debug_log_init: Error!! gPanicBase is still not initialized
+kdp_core zlib memory 0x8000
+Registered coredump handler for kernel
+Serial requested, consistent debug disabled or debug boot arg not present, configuring debugging over serial
+Initializing serial KDP
+[bp t=4 cpu=0 s=53] sysctl
+corecrypto_kext_start (tracing disabled)
+FIPSPOST_KEXT [2370712260] fipspost_post:218: [FIPSPOST][Module-ID] Apple corecrypto Module v27.0 [Apple silicon, Kernel, Software, SL1, N/A]
+FIPSPOST_KEXT [2370714009] fipspost_run_post:107: PASSED: (0 ms) - fipspost_post_hmac
+FIPSPOST_KEXT [2370726384] fipspost_run_post:107: PASSED: (0 ms) - fipspost_post_integrity
+FIPSPOST_KEXT [2370733625] fipspost_run_post:107: PASSED: (0 ms) - fipspost_post_indicator
+FIPSPOST_KEXT [2370734248] fipspost_run_post:107: PASSED: (0 ms) - fipspost_post_aes_ecb
+FIPSPOST_KEXT [2370734825] fipspost_run_post:107: PASSED: (0 ms) - fipspost_post_aes_cbc
+FIPSPOST_KEXT [2370980895] fipspost_run_post:107: PASSED: (12 ms) - fipspost_post_rsa_sig
+FIPSPOST_KEXT [2371494068] fipspost_run_post:107: PASSED: (26 ms) - fipspost_post_ecdsa
+FIPSPOST_KEXT [2371514329] fipspost_run_post:107: PASSED: (1 ms) - fipspost_post_ecdh
+FIPSPOST_KEXT [2371515246] fipspost_run_post:107: PASSED: (0 ms) - fipspost_post_aes_ccm
+FIPSPOST_KEXT [2371515887] fipspost_run_post:107: PASSED: (0 ms) - fipspost_post_aes_gcm
+FIPSPOST_KEXT [2371516638] fipspost_run_post:107: PASSED: (0 ms) - fipspost_post_aes_cmac
+FIPSPOST_KEXT [2371517877] fipspost_run_post:107: PASSED: (0 ms) - fipspost_post_hkdf
+FIPSPOST_KEXT [2371879575] fipspost_run_post:107: PASSED: (18 ms) - fipspost_post_pbkdf
+FIPSPOST_KEXT [2371882456] fipspost_run_post:107: PASSED: (0 ms) - fipspost_post_drbg_hmac
+FIPSPOST_KEXT [2371883319] fipspost_run_post:107: PASSED: (0 ms) - fipspost_post_kdf_ctr
+FIPSPOST_KEXT [2371883993] fipspost_run_post:107: PASSED: (0 ms) - fipspost_post_kdf_ctr_cmac
+FIPSPOST_KEXT [2371884790] fipspost_run_post:107: PASSED: (0 ms) - fipspost_post_aes_xts
+FIPSPOST_KEXT [2371885622] fipspost_run_post:107: PASSED: (0 ms) - fipspost_post_drbg_ctr
+FIPSPOST_KEXT [2371886268] fipspost_post:229: all tests PASSED (61 ms)
+corecrypto_kext_start completed successfully
+[bp t=4 cpu=0 s=54] PE_init_iokit
+iBoot version: 
+iBoot Stage 2 version: 
+IONVRAM.cpp:start:1447 - ...
+IONVRAM.cpp:initImageFormat:1586 - NVRAM size is 8192 bytes
+IONVRAM.cpp:getNVRAMProperties:1340 - _bankSize=0x2000, _bankCount=0x1, _currentBank=0
+IONVRAMCHRPHandler.cpp:unserializeImage:487 - NVRAM : commonPartitionOffset - 0x30, commonPartitionSize - 0x800, systemPartitionOffset - 0xffffffff, systemPartitionSize - 0
+IONVRAMCHRPHandler.cpp:unserializeVariables:584 - _commonSize 0x800, _systemSize 0
+IONVRAM.cpp:handleEphDM:1373 - ephemeral-data-mode not supported
+[bp t=4 cpu=0 s=55] early_boot
+ulock_initialize>thread_max=5120, ull_hash_buckets=2048
+vm: creating swapout thread
+vm: creating swapfile creation thread
+vm: creating swapfile GC thread
+memory outside the span: 75149 pages adopted, 0 refused
+lockdown_mode: lockdown mode in nvram is off
+[bp t=5 cpu=0 s=56] mac_policy_initmach
+[bp t=5 cpu=0 s=57] sysctl geometry ok
+[bp t=5 cpu=0 s=58] sysctl oid name2oid
+[bp t=5 cpu=0 s=59] sysctl handler done
+[bp t=5 cpu=0 s=60] sysctl geometry ok
+[bp t=5 cpu=0 s=61] sysctl oid hv_vmm_present
+[bp t=5 cpu=0 s=62] sysctl handler done
+[bp t=5 cpu=0 s=63] sysctl geometry ok
+[bp t=5 cpu=0 s=64] sysctl oid name2oid
+[bp t=5 cpu=0 s=65] sysctl handler done
+[bp t=5 cpu=0 s=66] sysctl geometry ok
+[bp t=5 cpu=0 s=67] sysctl oid hv_vmm_present
+[bp t=5 cpu=0 s=68] sysctl handler done
+[bp t=5 cpu=0 s=69] vnguard_policy_init
+[bp t=5 cpu=0 s=70] dtrace_early_init
+[bp t=5 cpu=0 s=71] trust_cache_init
+[bp t=5 cpu=0 s=72] OSKextRemoveKextBootstrap
+[bp t=5 cpu=0 s=73] machine_lockdown
+[bp t=5 cpu=0 s=74] kernel_do_post - done
+[bp t=5 cpu=0 s=75] PE_lockdown_iokit
+[bp t=5 cpu=0 s=76] bootstrap: bsd_init enter
+[bp t=5 cpu=0 s=77] bsd_init enter
+[bp t=5 cpu=0 s=78] bsd-progress: calling kauth_init
+
+[bp t=5 cpu=0 s=79] bsd_init: calling kauth_init
+
+[bp t=5 cpu=0 s=80] bsd-call: calling kauth_init
+
+[bp t=5 cpu=0 s=81] bsd-progress: calling process_name
+
+[bp t=5 cpu=0 s=82] bsd_init: calling process_name
+
+[bp t=5 cpu=0 s=83] bsd-call: calling process_name
+
+[bp t=5 cpu=0 s=84] bsd-progress: calling get_bsdthread_info
+
+[bp t=5 cpu=0 s=85] bsd_init: calling get_bsdthread_info
+
+[bp t=5 cpu=0 s=86] bsd-call: calling get_bsdthread_info
+
+[bp t=5 cpu=0 s=87] bsd-progress: calling chgproccnt
+
+[bp t=5 cpu=0 s=88] bsd_init: calling chgproccnt
+
+[bp t=5 cpu=0 s=89] bsd-call: calling chgproccnt
+
+[bp t=5 cpu=0 s=90] bsd-progress: calling kmem_suballoc
+
+[bp t=5 cpu=0 s=91] bsd_init: calling kmem_suballoc
+
+[bp t=5 cpu=0 s=92] bsd-call: calling kmem_suballoc
+
+[bp t=5 cpu=0 s=93] bsd-progress: calling bsd_bufferinit
+
+[bp t=5 cpu=0 s=94] bsd_init: calling bsd_bufferinit
+
+[bp t=5 cpu=0 s=95] bsd-call: calling bsd_bufferinit
+
+[bp t=5 cpu=0 s=96] bsd-progress: calling IOKitInitializeTime
+
+[bp t=5 cpu=0 s=97] bsd_init: calling IOKitInitializeTime
+
+[bp t=5 cpu=0 s=98] bsd-call: calling IOKitInitializeTime
+
+cpu_start() cpu: 0
+cpu_start() cpu: 1
+cpu_start() cpu: 2
+arm_cpu_init(): cpu 1 online
+cpu_start() cpu: 3
+arm_cpu_init(): cpu 2 online
+cpu_start() cpu: 4
+cpu_start() cpu: 5
+ vm_cache_geometry_colors: 32
+do_cacheid() - 65536 bytes WB cache (I:32768 D:32768 (separate)), 16-way assoc, 64 bytes/line
+arm_cpu_init(): cpu 3 online
+cpu_start() cpu: 6
+arm_cpu_init(): cpu 4 online
+cpu_start() cpu: 7
+arm_cpu_init(): cpu 5 online
+arm_cpu_init(): cpu 6 online
+arm_cpu_init(): cpu 7 online
+resume_cluster_powerdown_locked>calling sched_update_powered_cores to resume powerdown
+[bp t=5 cpu=4 s=99] sysctl geometry ok
+[bp t=5 cpu=4 s=100] sysctl oid name2oid
+[bp t=5 cpu=4 s=101] sysctl handler done
+[bp t=5 cpu=0 s=102] sysctl geometry ok
+[bp t=5 cpu=0 s=103] sysctl oid name2oid
+[bp t=5 cpu=0 s=104] sysctl handler done
+[bp t=5 cpu=0 s=105] bsd-progress: calling vfsinit
+
+[bp t=5 cpu=0 s=106] bsd_init: calling vfsinit
+
+[bp t=5 cpu=0 s=107] bsd-call: calling vfsinit
+
+[bp t=6 cpu=0 s=108] bsd-progress: calling proc_uuid_policy_init()
+
+[bp t=6 cpu=0 s=109] bsd_init: calling proc_uuid_policy_init()
+
+[bp t=6 cpu=0 s=110] bsd-call: calling proc_uuid_policy_init()
+
+[bp t=6 cpu=0 s=111] bsd-progress: calling net_update_uptime
+
+[bp t=6 cpu=0 s=112] bsd_init: calling net_update_uptime
+
+[bp t=6 cpu=0 s=113] bsd-call: calling net_update_uptime
+
+[bp t=6 cpu=0 s=114] bsd-progress: calling mbinit
+
+[bp t=6 cpu=0 s=115] bsd_init: calling mbinit
+
+[bp t=6 cpu=0 s=116] bsd-call: calling mbinit
+
+[bp t=6 cpu=0 s=117] bsd-progress: calling audit_init
+
+[bp t=6 cpu=0 s=118] bsd_init: calling audit_init
+
+[bp t=6 cpu=0 s=119] bsd-call: calling audit_init
+
+[bp t=6 cpu=0 s=120] bsd-progress: calling knote_init
+
+[bp t=6 cpu=0 s=121] bsd_init: calling knote_init
+
+[bp t=6 cpu=0 s=122] bsd-call: calling knote_init
+
+[bp t=6 cpu=0 s=123] bsd-progress: calling eventhandler_init
+
+[bp t=6 cpu=0 s=124] bsd_init: calling eventhandler_init
+
+[bp t=6 cpu=0 s=125] bsd-call: calling eventhandler_init
+
+[bp t=6 cpu=0 s=126] bsd-progress: calling aio_init
+
+[bp t=6 cpu=0 s=127] bsd_init: calling aio_init
+
+[bp t=6 cpu=0 s=128] bsd-call: calling aio_init
+
+[bp t=6 cpu=0 s=129] bsd-progress: calling pshm_cache_init
+
+[bp t=6 cpu=0 s=130] bsd_init: calling pshm_cache_init
+
+[bp t=6 cpu=0 s=131] bsd-call: calling pshm_cache_init
+
+[bp t=6 cpu=0 s=132] bsd-progress: calling psem_cache_init
+
+[bp t=6 cpu=0 s=133] bsd_init: calling psem_cache_init
+
+[bp t=6 cpu=0 s=134] bsd-call: calling psem_cache_init
+
+[bp t=6 cpu=0 s=135] bsd-progress: calling nwk_wq_init
+
+[bp t=6 cpu=0 s=136] bsd_init: calling nwk_wq_init
+
+[bp t=6 cpu=0 s=137] bsd-call: calling nwk_wq_init
+
+[bp t=6 cpu=0 s=138] bsd-progress: calling dlil_init
+
+[bp t=6 cpu=0 s=139] bsd_init: calling dlil_init
+
+[bp t=6 cpu=0 s=140] bsd-call: calling dlil_init
+
+SK: netagent is enabled by default for this platform
+DLIL: running SUM16 self-tests ... PASSED
+[bp t=6 cpu=0 s=141] bsd-progress: calling socketinit
+
+[bp t=6 cpu=0 s=142] bsd_init: calling socketinit
+
+[bp t=6 cpu=0 s=143] bsd-call: calling socketinit
+
+[bp t=6 cpu=0 s=144] bsd-progress: calling domaininit
+
+[bp t=6 cpu=0 s=145] bsd_init: calling domaininit
+
+[bp t=6 cpu=0 s=146] bsd-call: calling domaininit
+
+[bp t=7 cpu=0 s=147] bsd-progress: calling skywalk_init
+
+[bp t=7 cpu=0 s=148] bsd_init: calling skywalk_init
+
+[bp t=7 cpu=0 s=149] bsd-call: calling skywalk_init
+
+Skywalk: running self-tests
+Skywalk: sk_copy64_8 ... PASSED
+Skywalk: sk_copy32_8 ... PASSED
+Skywalk: sk_copy64_16 ... PASSED
+Skywalk: sk_copy32_16 ... PASSED
+Skywalk: sk_copy64_20 ... PASSED
+Skywalk: sk_copy64_24 ... PASSED
+Skywalk: sk_copy64_32 ... PASSED
+Skywalk: sk_copy32_32 ... PASSED
+Skywalk: sk_copy64_40 ... PASSED
+Skywalk: sk_copy64_64x ... PASSED
+Skywalk: sk_copy64_32x ... PASSED
+Skywalk: sk_copy64_8x ... PASSED
+Skywalk: sk_copy64_4x ... PASSED
+Skywalk: sk_zero_16 ... PASSED
+Skywalk: sk_zero_32 ... PASSED
+Skywalk: sk_zero_48 ... PASSED
+Skywalk: sk_zero_128 ... PASSED
+Skywalk: memcmp mask ... PASSED
+[bp t=7 cpu=0 s=150] bsd-progress: calling memorystatus_freeze_init
+
+[bp t=7 cpu=0 s=151] bsd_init: calling memorystatus_freeze_init
+
+[bp t=7 cpu=0 s=152] bsd-call: calling memorystatus_freeze_init
+
+[bp t=7 cpu=0 s=153] bsd-progress: calling memorystatus_init
+
+[bp t=7 cpu=0 s=154] bsd_init: calling memorystatus_init
+
+[bp t=7 cpu=0 s=155] bsd-call: calling memorystatus_init
+
+[bp t=7 cpu=0 s=156] bsd-progress: calling sysctl_mib_init
+
+[bp t=7 cpu=0 s=157] bsd_init: calling sysctl_mib_init
+
+[bp t=7 cpu=0 s=158] bsd-call: calling sysctl_mib_init
+
+[bp t=7 cpu=0 s=159] bsd-progress: calling bsd_autoconf
+
+[bp t=7 cpu=0 s=160] bsd_init: calling bsd_autoconf
+
+[bp t=7 cpu=0 s=161] bsd-call: calling bsd_autoconf
+
+bsd_autoconf: calling kminit
+QCOM USB WORKER hypervisor watchdog disarmed rc=0
+[bp t=7 cpu=0 s=162] sysctl geometry ok
+[bp t=7 cpu=0 s=163] sysctl oid name2oid
+[bp t=7 cpu=0 s=164] sysctl handler done
+[bp t=7 cpu=0 s=165] sysctl geometry ok
+[bp t=7 cpu=0 s=166] sysctl oid memsize
+[bp t=7 cpu=0 s=167] sysctl handler done
+QCOM USB WORKER active cpu=0 boot=0 period_ms=5 buffer=4194304
+
+SXNU1R 9783ec732c514d91 00000000 HELLO OK session=9783ec732c514d91 last_seq=00000000 control=1 72ad818c
+
+SXNU1R 9783ec732c514d91 00000000 HELLO OK session=9783ec732c514d91 last_seq=00000000 control=1 72ad818c
+CDC CLOCK cntfrq=19200000 xnu_hz=19200000 mono_ms=125894
+[bp t=7 cpu=4 s=168] sysctl geometry ok
+[bp t=7 cpu=4 s=169] sysctl oid name2oid
+[bp t=7 cpu=4 s=170] sysctl handler done
+[bp t=7 cpu=4 s=171] sysctl geometry ok
+[bp t=7 cpu=4 s=172] sysctl oid ncpu
+[bp t=7 cpu=4 s=173] sysctl handler done
+[bp t=7 cpu=4 s=174] sysctl geometry ok
+[bp t=7 cpu=4 s=175] sysctl oid name2oid
+[bp t=7 cpu=4 s=176] sysctl handler done
+[bp t=7 cpu=4 s=177] sysctl geometry ok
+[bp t=7 cpu=4 s=178] sysctl oid ncpu
+[bp t=7 cpu=4 s=179] sysctl handler done
+[bp t=7 cpu=4 s=180] sysctl geometry ok
+[bp t=7 cpu=4 s=181] sysctl oid name2oid
+[bp t=7 cpu=4 s=182] sysctl handler done
+[bp t=7 cpu=4 s=183] sysctl geometry ok
+[bp t=7 cpu=4 s=184] sysctl oid ncpu
+[bp t=7 cpu=4 s=185] sysctl handler done
+[bp t=7 cpu=4 s=186] sysctl geometry ok
+[bp t=7 cpu=4 s=187] sysctl oid name2oid
+[bp t=7 cpu=4 s=188] sysctl handler done
+[bp t=7 cpu=4 s=189] sysctl geometry ok
+[bp t=7 cpu=4 s=190] sysctl oid physicalcpu
+[bp t=7 cpu=4 s=191] sysctl handler done
+[bp t=7 cpu=4 s=192] sysctl geometry ok
+[bp t=7 cpu=4 s=193] sysctl oid name2oid
+[bp t=7 cpu=4 s=194] sysctl handler done
+[bp t=7 cpu=4 s=195] sysctl geometry ok
+[bp t=7 cpu=4 s=196] sysctl oid cachelinesize
+[bp t=7 cpu=4 s=197] sysctl handler done
+IOSurface allowing global lookups (with warnings)
+[bp t=7 cpu=5 s=198] sysctl geometry ok
+[bp t=7 cpu=5 s=199] sysctl oid name2oid
+[bp t=7 cpu=5 s=200] sysctl handler done
+[bp t=7 cpu=5 s=201] sysctl geometry ok
+[bp t=7 cpu=5 s=202] sysctl oid ncpu
+[bp t=7 cpu=5 s=203] sysctl handler done
+[bp t=7 cpu=5 s=204] sysctl geometry ok
+[bp t=7 cpu=5 s=205] sysctl oid name2oid
+[bp t=7 cpu=5 s=206] sysctl handler done
+[bp t=7 cpu=5 s=207] sysctl geometry ok
+[bp t=7 cpu=5 s=208] sysctl oid ncpu
+[bp t=7 cpu=5 s=209] sysctl handler done
+[bp t=7 cpu=5 s=210] sysctl geometry ok
+[bp t=7 cpu=5 s=211] sysctl oid name2oid
+[bp t=7 cpu=5 s=212] sysctl handler done
+[bp t=7 cpu=5 s=213] sysctl geometry ok
+[bp t=7 cpu=5 s=214] sysctl oid ncpu
+[bp t=7 cpu=5 s=215] sysctl handler done
+[bp t=7 cpu=4 s=216] sysctl geometry ok
+[bp t=7 cpu=4 s=217] sysctl oid name2oid
+[bp t=7 cpu=4 s=218] sysctl handler done
+[bp t=7 cpu=4 s=219] sysctl geometry ok
+[bp t=7 cpu=4 s=220] sysctl oid ncpu
+[bp t=7 cpu=4 s=221] sysctl handler done
+[bp t=7 cpu=4 s=222] sysctl geometry ok
+[bp t=7 cpu=4 s=223] sysctl oid name2oid
+[bp t=7 cpu=4 s=224] sysctl handler done
+[bp t=7 cpu=4 s=225] sysctl geometry ok
+[bp t=7 cpu=4 s=226] sysctl oid memsize
+[bp t=7 cpu=4 s=227] sysctl handler done
+[bp t=7 cpu=4 s=228] sysctl geometry ok
+[bp t=7 cpu=4 s=229] sysctl oid name2oid
+[bp t=7 cpu=4 s=230] sysctl handler done
+[bp t=7 cpu=4 s=231] sysctl geometry ok
+[bp t=7 cpu=4 s=232] sysctl oid memsize
+[bp t=7 cpu=4 s=233] sysctl handler done
+[bp t=7 cpu=0 s=234] bsd-progress: calling loopattach
+
+[bp t=7 cpu=0 s=235] bsd_init: calling loopattach
+
+[bp t=7 cpu=0 s=236] bsd-call: calling loopattach
+
+[bp t=7 cpu=0 s=237] bsd-progress: calling ether_family_init
+
+[bp t=7 cpu=0 s=238] bsd_init: calling ether_family_init
+
+[bp t=7 cpu=0 s=239] bsd-call: calling ether_family_init
+
+[bp t=7 cpu=0 s=240] bsd-progress: calling net_init_run
+
+[bp t=7 cpu=0 s=241] bsd_init: calling net_init_run
+
+[bp t=7 cpu=0 s=242] bsd-call: calling net_init_run
+
+[bp t=7 cpu=0 s=243] bsd-progress: calling inittodr
+
+[bp t=7 cpu=0 s=244] bsd_init: calling inittodr
+
+[bp t=7 cpu=0 s=245] bsd-call: calling inittodr
+
+[bp t=7 cpu=0 s=246] bsd-progress: calling setconf
+
+[bp t=7 cpu=0 s=247] bsd_init: calling setconf
+
+[bp t=7 cpu=0 s=248] bsd-call: calling setconf
+
+[bp t=7 cpu=4 s=249] sysctl geometry ok
+[bp t=7 cpu=4 s=250] sysctl oid name2oid
+[bp t=7 cpu=4 s=251] sysctl handler done
+[bp t=7 cpu=4 s=252] sysctl geometry ok
+[bp t=7 cpu=4 s=253] sysctl oid memsize
+[bp t=7 cpu=4 s=254] sysctl handler done
+[bp t=7 cpu=3 s=255] sysctl geometry ok
+[bp t=7 cpu=3 s=256] sysctl oid name2oid
+[bp t=7 cpu=3 s=257] sysctl handler done
+[bp t=7 cpu=3 s=258] sysctl geometry ok
+[bp t=7 cpu=3 s=259] sysctl oid memsize
+[bp t=7 cpu=3 s=260] sysctl handler done
+[bp t=7 cpu=0 s=261] bsd-progress: vfs_mountroot
+
+[bp t=7 cpu=0 s=262] bsd_init: vfs_mountroot
+
+[bp t=7 cpu=0 s=263] bsd-call: vfs_mountroot
+
+[bp t=7 cpu=0 s=264] vfs_mountroot enter
+[bp t=7 cpu=0 s=265] sysctl geometry ok
+[bp t=7 cpu=0 s=266] sysctl oid name2oid
+[bp t=7 cpu=0 s=267] sysctl handler done
+[bp t=7 cpu=0 s=268] sysctl geometry ok
+[bp t=7 cpu=0 s=269] sysctl oid memsize
+[bp t=7 cpu=0 s=270] sysctl handler done
+[bp t=7 cpu=0 s=271] vfs_mountroot mounted; authentication pending
+[bp t=7 cpu=0 s=272] bsd-progress: calling VFS_ROOT
+
+[bp t=7 cpu=0 s=273] bsd_init: calling VFS_ROOT
+
+[bp t=7 cpu=0 s=274] bsd-call: calling VFS_ROOT
+
+[bp t=7 cpu=0 s=275] root authentication decision recorded
+[bp t=7 cpu=0 s=276] bsd-progress: calling devfs_kernel_mount
+
+[bp t=7 cpu=0 s=277] bsd_init: calling devfs_kernel_mount
+
+[bp t=7 cpu=0 s=278] bsd-call: calling devfs_kernel_mount
+
+[bp t=7 cpu=0 s=279] bsd-progress: calling siginit
+
+[bp t=7 cpu=0 s=280] bsd_init: calling siginit
+
+[bp t=7 cpu=0 s=281] bsd-call: calling siginit
+
+[bp t=7 cpu=0 s=282] bsd-progress: calling bsd_utaskbootstrap
+
+[bp t=7 cpu=0 s=283] bsd_init: calling bsd_utaskbootstrap
+
+[bp t=7 cpu=0 s=284] bsd-call: calling bsd_utaskbootstrap
+
+[bp t=7 cpu=0 s=285] bsd-progress: calling mountroot_post_hook
+
+[bp t=7 cpu=0 s=286] bsd_init: calling mountroot_post_hook
+
+[bp t=7 cpu=0 s=287] bsd-call: calling mountroot_post_hook
+
+[bp t=7 cpu=4 s=288] pid1: process_name enter
+[bp t=7 cpu=4 s=289] pid1: process_name returned
+[bp t=7 cpu=4 s=290] pid1: ux_handler_setup enter
+[bp t=7 cpu=0 s=291] bsd-progress: done
+
+[bp t=7 cpu=4 s=292] pid1: ux_handler_setup returned
+[bp t=7 cpu=4 s=293] pid1: mac_cred_label_associate_user enter
+[bp t=7 cpu=4 s=294] pid1: mac_cred_label_associate_user returned
+[bp t=7 cpu=0 s=295] bsd_init: done
+
+[bp t=7 cpu=4 s=296] pid1: vm_init_before_launchd enter
+[bp t=7 cpu=0 s=297] bsd-call: done
+
+[bp t=7 cpu=4 s=298] pid1: vm_init_before_launchd returned
+[bp t=7 cpu=4 s=299] pid1: bsd_list_tests enter
+[bp t=7 cpu=0 s=300] bootstrap: bsd_init returned
+[bp t=7 cpu=4 s=301] pid1: bsd_list_tests returned
+[bp t=7 cpu=4 s=302] pid1: bsd_do_post enter
+[bp t=7 cpu=0 s=303] bootstrap: kdebug_free_early_buf enter
+[bp t=7 cpu=4 s=304] pid1: bsd_do_post returned
+[bp t=7 cpu=0 s=305] bootstrap: kdebug_free_early_buf returned
+[bp t=7 cpu=4 s=306] bsd-progress: bsd_do_post - done
+[bp t=7 cpu=4 s=307] bsd_init: bsd_do_post - done
+[bp t=7 cpu=0 s=308] bootstrap: serial_keyboard_init enter
+[bp t=7 cpu=4 s=309] bsd-call: bsd_do_post - done
+[bp t=7 cpu=4 s=310] pid1: load_init_program enter
+Serial keyboard started
+[bp t=7 cpu=4 s=311] load_init_program enter
+[bp t=7 cpu=4 s=312] exec log create enter
+[bp t=7 cpu=4 s=313] exec log create returned
+[bp t=7 cpu=4 s=314] init scratch allocate enter
+[bp t=7 cpu=4 s=315] init scratch allocate returned
+[bp t=7 cpu=4 s=316] SystemOS mount enter
+[bp t=7 cpu=0 s=317] bootstrap: serial_keyboard_init returned
+[bp t=7 cpu=4 s=318] oprobe: enter cache_prepare
+[bp t=7 cpu=0 s=319] bootstrap: vm_page_init_local_q enter
+[bp t=7 cpu=0 s=320] bootstrap: vm_page_init_local_q returned
+[bp t=7 cpu=0 s=321] bootstrap: thread_bind enter
+[bp t=7 cpu=0 s=322] bootstrap: thread_bind returned
+[bp t=7 cpu=0 s=323] bootstrap: resume_cluster_powerdown enter
+resume_cluster_powerdown_locked>calling sched_update_powered_cores to resume powerdown
+[bp t=7 cpu=0 s=324] bootstrap: resume_cluster_powerdown returned
+[bp t=7 cpu=4 s=325] oprobe: root=16777225 os=0
+[bp t=7 cpu=0 s=326] bootstrap: vm_pages_array_finalize enter
+[bp t=7 cpu=0 s=327] bootstrap: vm_pages_array_finalize returned
+[bp t=7 cpu=0 s=328] bootstrap: vm_pageout enter
+[bp t=7 cpu=4 s=329] oprobe: expect FC4B5040-F65A-4655-9241-F8082AF5CA0A
+[bp t=7 cpu=4 s=330] oprobe: recovery dev=16777225 win=16777225 same=1 f=0
+[bp t=7 cpu=4 s=331] oprobe: boot-arg present
+[bp t=7 cpu=4 s=332] oprobe: skipIgnition published
+[bp t=7 cpu=4 s=333] SystemOS mount returned
+[bp t=7 cpu=4 s=334] Data mount enter
+[bp t=7 cpu=4 s=335] Data mount returned
+[bp t=7 cpu=4 s=336] temporary watchdog launch policy enter
+[bp t=7 cpu=4 s=337] Data root probe
+[bp t=7 cpu=4 s=338] Data root var=-2 db=0 ro=0 same=0 -
+[bp t=7 cpu=4 s=339] launch policy skipped for this root
+[bp t=7 cpu=4 s=340] temporary watchdog launch policy ready
+[bp t=7 cpu=4 s=341] boot snapshot enter
+[bp t=7 cpu=4 s=342] boot snapshot returned
+[bp t=7 cpu=4 s=343] init exec returned 2
+P1 BLOCK n=2 cpu=5 why=0 taken=2 age_s=126 ev=fffffff4c6b6e7a0 bt=fffffff00baf1838,fffffff00bb06da4
+[bp t=7 cpu=4 s=344] init exec returned 0
+[bp t=7 cpu=4 s=345] pid1: load_init_program returned
+[bp t=7 cpu=4 s=346] init bsd tail
+[bp t=7 cpu=5 s=347] p1 mtrap 28 n1
+[bp t=7 cpu=5 s=348] p1 mtrap 26 n2
+[bp t=7 cpu=5 s=349] p1 syscall 372 n1
+[bp t=7 cpu=5 s=350] p1 syscall 38 n2
+[bp t=7 cpu=5 s=351] p1 mtrap 14 n3
+[bp t=7 cpu=5 s=352] p1 syscall 483 n3
+[bp t=7 cpu=5 s=353] p1 syscall 38 n4
+[bp t=7 cpu=5 s=354] p1 mtrap 14 n4
+[bp t=7 cpu=5 s=355] p1 mtrap 14 n5
+[bp t=7 cpu=5 s=356] p1 mtrap 14 n6
+[bp t=7 cpu=5 s=357] p1 syscall 427 n5
+[bp t=7 cpu=5 s=358] p1 syscall 294 n6
+[bp t=7 cpu=5 s=359] p1 mtrap 14 n7
+[bp t=7 cpu=5 s=360] p1 mtrap 15 n8
+[bp t=7 cpu=5 s=361] p1 syscall 20 n7
+[bp t=7 cpu=5 s=362] p1 mtrap 12 n9
+[bp t=7 cpu=5 s=363] p1 mtrap 14 n10
+[bp t=7 cpu=5 s=364] p1 syscall 38 n8
+[bp t=7 cpu=5 s=365] p1 mtrap 14 n11
+[bp t=7 cpu=5 s=366] p1 syscall 38 n9
+[bp t=7 cpu=5 s=367] p1 syscall 427 n10
+[bp t=7 cpu=5 s=368] p1 syscall 427 n11
+[bp t=7 cpu=5 s=369] p1 syscall 483 n12
+[bp t=7 cpu=5 s=370] p1 syscall 381 n13
+[bp t=7 cpu=5 s=371] p1 syscall 483 n14
+[bp t=7 cpu=5 s=372] p1 sysctl 0 3 -1 n15
+[bp t=7 cpu=5 s=373] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n1
+[bp t=7 cpu=5 s=374] sysctl geometry ok
+[bp t=7 cpu=5 s=375] sysctl oid name2oid
+[bp t=7 cpu=5 s=376] sysctl handler done
+[bp t=7 cpu=5 s=377] p1 sysctl 100 100 101 n16
+[bp t=7 cpu=5 s=378] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n2
+[bp t=7 cpu=5 s=379] sysctl geometry ok
+[bp t=7 cpu=5 s=380] sysctl oid lockdown_mode_state
+[bp t=7 cpu=5 s=381] sysctl handler done
+[bp t=7 cpu=5 s=382] p1 syscall 381 n17
+[bp t=7 cpu=5 s=383] p1 sysctl 0 3 -1 n18
+[bp t=7 cpu=5 s=384] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n3
+[bp t=7 cpu=5 s=385] sysctl geometry ok
+[bp t=7 cpu=5 s=386] sysctl oid name2oid
+[bp t=7 cpu=5 s=387] sysctl handler done
+[bp t=7 cpu=5 s=388] p1 sysctl 1 168 -1 n19
+[bp t=7 cpu=5 s=389] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n4
+[bp t=7 cpu=5 s=390] sysctl geometry ok
+[bp t=7 cpu=5 s=391] sysctl oid bootargs
+[bp t=7 cpu=5 s=392] sysctl handler done
+[bp t=7 cpu=5 s=393] p1 sysctl 0 3 -1 n20
+[bp t=7 cpu=5 s=394] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n5
+[bp t=7 cpu=5 s=395] sysctl geometry ok
+[bp t=7 cpu=5 s=396] sysctl oid name2oid
+[bp t=7 cpu=5 s=397] sysctl handler done
+[bp t=7 cpu=5 s=398] p1 sysctl 1 168 -1 n21
+[bp t=7 cpu=5 s=399] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n6
+[bp t=7 cpu=5 s=400] sysctl geometry ok
+[bp t=7 cpu=5 s=401] sysctl oid bootargs
+[bp t=7 cpu=5 s=402] sysctl handler done
+[bp t=7 cpu=5 s=403] p1 syscall 5 n22
+[bp t=7 cpu=5 s=404] p1 syscall 381 n23
+[bp t=7 cpu=5 s=405] p1 syscall 294 n24
+[bp t=7 cpu=5 s=406] p1 syscall 5 n25
+[bp t=7 cpu=5 s=407] p1 write fd1 n26
+[bp t=7 cpu=5 s=408] p1 write fd1 n27
+[bp t=7 cpu=5 s=409] p1 write fd1 n28
+[bp t=7 cpu=5 s=410] p1 syscall 6 n29
+[bp t=7 cpu=5 s=411] p1 syscall 463 n30
+[bp t=7 cpu=5 s=412] p1 syscall 470 n31
+[bp t=7 cpu=5 s=413] p1 syscall 463 n32
+[bp t=7 cpu=5 s=414] p1 syscall 339 n33
+[bp t=7 cpu=5 s=415] p1 syscall 153 n34
+[bp t=7 cpu=5 s=416] p1 syscall 92 n35
+[bp t=7 cpu=5 s=417] p1 syscall 197 n36
+[bp t=7 cpu=5 s=418] p1 syscall 73 n37
+[bp t=7 cpu=5 s=419] p1 syscall 153 n38
+[bp t=7 cpu=5 s=420] p1 syscall 463 n39
+[bp t=7 cpu=5 s=421] p1 syscall 339 n40
+[bp t=7 cpu=5 s=422] p1 syscall 153 n41
+[bp t=7 cpu=5 s=423] p1 syscall 92 n42
+[bp t=7 cpu=5 s=424] p1 syscall 197 n43
+[bp t=7 cpu=5 s=425] p1 syscall 73 n44
+[bp t=7 cpu=5 s=426] p1 syscall 463 n45
+[bp t=7 cpu=5 s=427] p1 syscall 339 n46
+[bp t=7 cpu=5 s=428] p1 syscall 153 n47
+[bp t=7 cpu=5 s=429] p1 syscall 92 n48
+[bp t=7 cpu=5 s=430] p1 syscall 197 n49
+[bp t=7 cpu=5 s=431] p1 syscall 73 n50
+[bp t=7 cpu=5 s=432] p1 syscall 463 n51
+[bp t=7 cpu=5 s=433] p1 syscall 339 n52
+[bp t=7 cpu=5 s=434] p1 syscall 153 n53
+[bp t=7 cpu=5 s=435] p1 syscall 92 n54
+[bp t=7 cpu=5 s=436] p1 syscall 197 n55
+[bp t=7 cpu=5 s=437] p1 syscall 73 n56
+[bp t=7 cpu=5 s=438] p1 syscall 463 n57
+[bp t=7 cpu=5 s=439] p1 syscall 339 n58
+[bp t=7 cpu=5 s=440] p1 syscall 153 n59
+[bp t=7 cpu=5 s=441] p1 syscall 92 n60
+[bp t=7 cpu=5 s=442] p1 syscall 197 n61
+[bp t=7 cpu=5 s=443] p1 syscall 73 n62
+[bp t=7 cpu=5 s=444] p1 syscall 463 n63
+[bp t=7 cpu=5 s=445] p1 syscall 339 n64
+[bp t=7 cpu=5 s=446] p1 syscall 153 n65
+[bp t=7 cpu=5 s=447] p1 syscall 92 n66
+[bp t=7 cpu=5 s=448] p1 syscall 197 n67
+[bp t=7 cpu=5 s=449] p1 syscall 73 n68
+[bp t=7 cpu=5 s=450] p1 syscall 463 n69
+[bp t=7 cpu=5 s=451] p1 syscall 339 n70
+[bp t=7 cpu=5 s=452] p1 syscall 153 n71
+[bp t=7 cpu=5 s=453] p1 syscall 92 n72
+[bp t=7 cpu=5 s=454] p1 syscall 197 n73
+[bp t=7 cpu=5 s=455] p1 syscall 73 n74
+[bp t=7 cpu=5 s=456] p1 syscall 463 n75
+[bp t=7 cpu=5 s=457] p1 syscall 339 n76
+[bp t=7 cpu=5 s=458] p1 syscall 153 n77
+[bp t=7 cpu=5 s=459] p1 syscall 92 n78
+[bp t=7 cpu=5 s=460] p1 syscall 197 n79
+[bp t=7 cpu=5 s=461] p1 syscall 73 n80
+[bp t=7 cpu=5 s=462] p1 syscall 463 n81
+[bp t=7 cpu=5 s=463] p1 syscall 339 n82
+[bp t=7 cpu=5 s=464] p1 syscall 153 n83
+[bp t=7 cpu=5 s=465] p1 syscall 92 n84
+[bp t=7 cpu=5 s=466] p1 syscall 197 n85
+[bp t=7 cpu=5 s=467] p1 syscall 73 n86
+[bp t=7 cpu=5 s=468] p1 syscall 463 n87
+[bp t=7 cpu=5 s=469] p1 syscall 339 n88
+[bp t=7 cpu=5 s=470] p1 syscall 153 n89
+[bp t=7 cpu=5 s=471] p1 syscall 92 n90
+[bp t=7 cpu=5 s=472] p1 syscall 197 n91
+[bp t=7 cpu=5 s=473] p1 syscall 73 n92
+[bp t=7 cpu=5 s=474] p1 syscall 463 n93
+[bp t=7 cpu=5 s=475] p1 syscall 339 n94
+[bp t=7 cpu=5 s=476] p1 syscall 153 n95
+[bp t=7 cpu=5 s=477] p1 syscall 92 n96
+[bp t=7 cpu=5 s=478] p1 syscall 197 n97
+[bp t=7 cpu=5 s=479] p1 syscall 73 n98
+[bp t=7 cpu=5 s=480] p1 syscall 463 n99
+[bp t=7 cpu=5 s=481] p1 syscall 339 n100
+[bp t=7 cpu=5 s=482] p1 syscall 153 n101
+[bp t=7 cpu=5 s=483] p1 syscall 92 n102
+[bp t=7 cpu=5 s=484] p1 syscall 197 n103
+[bp t=7 cpu=5 s=485] p1 syscall 73 n104
+[bp t=7 cpu=5 s=486] p1 syscall 463 n105
+[bp t=7 cpu=5 s=487] p1 syscall 339 n106
+[bp t=7 cpu=5 s=488] p1 syscall 153 n107
+[bp t=7 cpu=5 s=489] p1 syscall 92 n108
+[bp t=7 cpu=5 s=490] p1 syscall 197 n109
+[bp t=7 cpu=5 s=491] p1 syscall 73 n110
+[bp t=7 cpu=5 s=492] p1 syscall 463 n111
+[bp t=7 cpu=5 s=493] p1 syscall 339 n112
+[bp t=7 cpu=5 s=494] p1 syscall 153 n113
+[bp t=7 cpu=5 s=495] p1 syscall 92 n114
+[bp t=7 cpu=5 s=496] p1 syscall 197 n115
+[bp t=7 cpu=5 s=497] p1 syscall 73 n116
+[bp t=7 cpu=5 s=498] p1 syscall 463 n117
+[bp t=7 cpu=5 s=499] p1 syscall 339 n118
+[bp t=7 cpu=5 s=500] p1 syscall 153 n119
+[bp t=7 cpu=5 s=501] p1 syscall 92 n120
+[bp t=7 cpu=5 s=502] p1 syscall 197 n121
+[bp t=7 cpu=5 s=503] p1 syscall 73 n122
+[bp t=7 cpu=5 s=504] p1 syscall 463 n123
+[bp t=7 cpu=5 s=505] p1 syscall 339 n124
+[bp t=7 cpu=5 s=506] p1 syscall 153 n125
+[bp t=7 cpu=5 s=507] p1 syscall 92 n126
+[bp t=7 cpu=5 s=508] p1 syscall 197 n127
+[bp t=7 cpu=5 s=509] p1 syscall 73 n128
+[bp t=7 cpu=5 s=510] p1 syscall 463 n129
+[bp t=7 cpu=5 s=511] p1 syscall 339 n130
+[bp t=7 cpu=5 s=512] p1 syscall 153 n131
+[bp t=7 cpu=5 s=513] p1 syscall 92 n132
+[bp t=7 cpu=5 s=514] p1 syscall 197 n133
+[bp t=7 cpu=5 s=515] p1 syscall 73 n134
+[bp t=7 cpu=5 s=516] p1 syscall 463 n135
+[bp t=7 cpu=5 s=517] p1 syscall 339 n136
+[bp t=7 cpu=5 s=518] p1 syscall 153 n137
+[bp t=7 cpu=5 s=519] p1 syscall 92 n138
+[bp t=7 cpu=5 s=520] p1 syscall 197 n139
+[bp t=7 cpu=5 s=521] p1 syscall 73 n140
+[bp t=7 cpu=5 s=522] p1 syscall 463 n141
+[bp t=7 cpu=5 s=523] p1 syscall 339 n142
+[bp t=7 cpu=5 s=524] p1 syscall 153 n143
+[bp t=7 cpu=5 s=525] p1 syscall 92 n144
+[bp t=7 cpu=5 s=526] p1 syscall 197 n145
+[bp t=7 cpu=5 s=527] p1 syscall 73 n146
+[bp t=7 cpu=5 s=528] p1 syscall 463 n147
+[bp t=7 cpu=5 s=529] p1 syscall 339 n148
+[bp t=7 cpu=5 s=530] p1 syscall 153 n149
+[bp t=7 cpu=5 s=531] p1 syscall 92 n150
+[bp t=7 cpu=5 s=532] p1 syscall 197 n151
+[bp t=7 cpu=5 s=533] p1 syscall 73 n152
+[bp t=7 cpu=5 s=534] p1 mtrap 10 n12
+[bp t=7 cpu=5 s=535] p1 syscall 427 n153
+[bp t=7 cpu=5 s=536] p1 sysctl 0 3 -1 n154
+[bp t=7 cpu=5 s=537] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n7
+[bp t=7 cpu=5 s=538] sysctl geometry ok
+[bp t=7 cpu=5 s=539] sysctl oid name2oid
+[bp t=7 cpu=5 s=540] sysctl handler done
+[bp t=7 cpu=5 s=541] p1 sysctl 6 100 100 n155
+[bp t=7 cpu=5 s=542] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n8
+[bp t=7 cpu=5 s=543] sysctl geometry ok
+[bp t=7 cpu=5 s=544] sysctl oid caps
+[bp t=7 cpu=5 s=545] sysctl handler done
+[bp t=7 cpu=5 s=546] p1 syscall 153 n156
+[bp t=7 cpu=5 s=547] p1 syscall 536 n157
+[bp t=7 cpu=5 s=548] p1 mtrap 12 n13
+[bp t=7 cpu=5 s=549] p1 syscall 6 n158
+[bp t=7 cpu=5 s=550] p1 syscall 6 n159
+[bp t=7 cpu=5 s=551] p1 syscall 6 n160
+[bp t=7 cpu=5 s=552] p1 syscall 6 n161
+[bp t=7 cpu=5 s=553] p1 syscall 6 n162
+[bp t=7 cpu=5 s=554] p1 syscall 6 n163
+[bp t=7 cpu=5 s=555] p1 syscall 6 n164
+[bp t=7 cpu=5 s=556] p1 syscall 6 n165
+[bp t=7 cpu=5 s=557] p1 syscall 6 n166
+[bp t=7 cpu=5 s=558] p1 syscall 6 n167
+[bp t=7 cpu=5 s=559] p1 syscall 6 n168
+[bp t=7 cpu=5 s=560] p1 syscall 6 n169
+[bp t=7 cpu=5 s=561] p1 syscall 6 n170
+[bp t=7 cpu=5 s=562] p1 syscall 6 n171
+[bp t=7 cpu=5 s=563] p1 syscall 6 n172
+[bp t=7 cpu=5 s=564] p1 syscall 6 n173
+[bp t=7 cpu=5 s=565] p1 syscall 6 n174
+[bp t=7 cpu=5 s=566] p1 syscall 6 n175
+[bp t=7 cpu=5 s=567] p1 syscall 6 n176
+[bp t=7 cpu=5 s=568] p1 syscall 6 n177
+[bp t=7 cpu=5 s=569] p1 syscall 294 n178
+[bp t=7 cpu=5 s=570] p1 syscall 5 n179
+[bp t=7 cpu=5 s=571] p1 write fd1 n180
+[bp t=7 cpu=5 s=572] p1 write fd1 n181
+[bp t=7 cpu=5 s=573] p1 write fd1 n182
+[bp t=7 cpu=5 s=574] p1 syscall 6 n183
+[bp t=7 cpu=5 s=575] p1 mtrap 14 n14
+[bp t=7 cpu=5 s=576] p1 mtrap 14 n15
+[bp t=7 cpu=5 s=577] p1 mtrap 14 n16
+[bp t=7 cpu=5 s=578] p1 syscall 427 n184
+[bp t=7 cpu=5 s=579] p1 syscall 345 n185
+[bp t=7 cpu=5 s=580] p1 syscall 33 n186
+[bp t=7 cpu=5 s=581] p1 syscall 338 n187
+[bp t=7 cpu=5 s=582] p1 syscall 5 n188
+[bp t=7 cpu=5 s=583] p1 syscall 197 n189
+[bp t=7 cpu=5 s=584] p1 syscall 92 n190
+[bp t=7 cpu=5 s=585] p1 syscall 73 n191
+[bp t=7 cpu=5 s=586] p1 syscall 6 n192
+[bp t=7 cpu=5 s=587] p1 syscall 338 n193
+[bp t=7 cpu=5 s=588] p1 syscall 5 n194
+[bp t=7 cpu=5 s=589] p1 syscall 197 n195
+[bp t=7 cpu=5 s=590] p1 syscall 92 n196
+[bp t=7 cpu=5 s=591] p1 syscall 73 n197
+[bp t=7 cpu=5 s=592] p1 syscall 6 n198
+[bp t=7 cpu=5 s=593] p1 syscall 338 n199
+[bp t=7 cpu=5 s=594] p1 syscall 5 n200
+[bp t=7 cpu=5 s=595] p1 syscall 197 n201
+[bp t=7 cpu=5 s=596] p1 syscall 92 n202
+[bp t=7 cpu=5 s=597] p1 syscall 73 n203
+[bp t=7 cpu=5 s=598] p1 syscall 6 n204
+[bp t=7 cpu=5 s=599] p1 syscall 5 n205
+[bp t=7 cpu=5 s=600] p1 write fd1 n206
+[bp t=7 cpu=5 s=601] p1 write fd1 n207
+[bp t=7 cpu=5 s=602] p1 write fd1 n208
+[bp t=7 cpu=5 s=603] p1 write fd1 n209
+[bp t=7 cpu=5 s=604] p1 syscall 6 n210
+[bp t=7 cpu=5 s=605] p1 sysctl 0 3 -1 n211
+[bp t=7 cpu=5 s=606] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n9
+[bp t=7 cpu=5 s=607] sysctl geometry ok
+[bp t=7 cpu=5 s=608] sysctl oid name2oid
+[bp t=7 cpu=5 s=609] sysctl handler done
+[bp t=7 cpu=5 s=610] p1 sysctl 1 167 -1 n212
+[bp t=7 cpu=5 s=611] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n10
+[bp t=7 cpu=5 s=612] sysctl geometry ok
+[bp t=7 cpu=5 s=613] sysctl oid dyld_flags
+[bp t=7 cpu=5 s=614] sysctl handler done
+[bp t=7 cpu=5 s=615] p1 syscall 6 n213
+[bp t=7 cpu=5 s=616] p1 syscall 74 n214
+[bp t=7 cpu=4 s=617] sysctl geometry ok
+[bp t=7 cpu=4 s=618] sysctl oid name2oid
+[bp t=7 cpu=4 s=619] sysctl handler done
+[bp t=7 cpu=4 s=620] sysctl geometry ok
+[bp t=7 cpu=4 s=621] sysctl oid memsize
+[bp t=7 cpu=4 s=622] sysctl handler done
+[bp t=7 cpu=5 s=623] p1 mtrap 10 n17
+[bp t=7 cpu=5 s=624] p1 syscall 338 n215
+[bp t=7 cpu=5 s=625] p1 syscall 5 n216
+[bp t=7 cpu=5 s=626] p1 syscall 197 n217
+[bp t=7 cpu=5 s=627] p1 syscall 92 n218
+[bp t=7 cpu=5 s=628] p1 syscall 73 n219
+[bp t=7 cpu=5 s=629] p1 syscall 6 n220
+[bp t=7 cpu=5 s=630] p1 syscall 5 n221
+[bp t=7 cpu=5 s=631] p1 syscall 381 n222
+[bp t=7 cpu=5 s=632] p1 syscall 550 n223
+[bp t=7 cpu=5 s=633] p1 syscall 6 n224
+[bp t=7 cpu=5 s=634] p1 syscall 74 n225
+[bp t=7 cpu=5 s=635] p1 mtrap 12 n18
+[bp t=7 cpu=5 s=636] p1 mtrap 15 n19
+[bp t=7 cpu=5 s=637] p1 mtrap 12 n20
+[bp t=7 cpu=5 s=638] p1 syscall 5 n226
+[bp t=7 cpu=5 s=639] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n11
+[bp t=7 cpu=5 s=640] sysctl geometry ok
+[bp t=7 cpu=5 s=641] sysctl oid name2oid
+[bp t=7 cpu=5 s=642] sysctl handler done
+[bp t=7 cpu=5 s=643] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n12
+[bp t=7 cpu=5 s=644] sysctl geometry ok
+[bp t=7 cpu=5 s=645] sysctl oid bootuuid
+[bp t=7 cpu=5 s=646] sysctl handler done
+[bp t=7 cpu=5 s=647] p1 syscall 54 n227
+[bp t=7 cpu=5 s=648] p1 syscall 6 n228
+[bp t=7 cpu=5 s=649] p1 syscall 294 n229
+[bp t=7 cpu=5 s=650] p1 mtrap 14 n21
+[bp t=7 cpu=5 s=651] p1 mtrap 14 n22
+[bp t=7 cpu=5 s=652] p1 mtrap 28 n23
+[bp t=7 cpu=5 s=653] p1 mtrap 26 n24
+[bp t=7 cpu=5 s=654] p1 syscall 33 n230
+[bp t=7 cpu=5 s=655] p1 mtrap 14 n25
+[bp t=7 cpu=5 s=656] p1 mtrap 14 n26
+[bp t=7 cpu=5 s=657] p1 mtrap 14 n27
+[bp t=7 cpu=5 s=658] p1 mtrap 14 n28
+[bp t=7 cpu=5 s=659] p1 mtrap 24 n29
+[bp t=7 cpu=5 s=660] p1 mtrap 47 n30
+[bp t=7 cpu=5 s=661] p1 mtrap 15 n31
+[bp t=7 cpu=5 s=662] p1 mtrap 29 n32
+[bp t=7 cpu=5 s=663] p1 mtrap 47 n33
+[bp t=7 cpu=5 s=664] p1 mtrap 18 n34
+[bp t=7 cpu=5 s=665] p1 mtrap 24 n35
+[bp t=7 cpu=5 s=666] p1 syscall 366 n231
+[bp t=7 cpu=5 s=667] p1 mtrap 29 n36
+[bp t=7 cpu=5 s=668] p1 mtrap 47 n37
+[bp t=7 cpu=5 s=669] p1 mtrap 47 n38
+[bp t=7 cpu=5 s=670] p1 mtrap 18 n39
+[bp t=7 cpu=5 s=671] p1 syscall 20 n232
+[bp t=7 cpu=5 s=672] p1 syscall 169 n233
+[bp t=7 cpu=5 s=673] p1 syscall 266 n234
+[bp t=7 cpu=5 s=674] p1 syscall 54 n235
+[bp t=7 cpu=5 s=675] p1 syscall 54 n236
+[bp t=7 cpu=5 s=676] p1 syscall 116 n237
+[bp t=7 cpu=5 s=677] p1 syscall 500 n238
+[bp t=7 cpu=5 s=678] p1 mtrap 47 n40
+[bp t=7 cpu=5 s=679] p1 mtrap 12 n41
+[bp t=7 cpu=5 s=680] p1 mtrap 15 n42
+[bp t=7 cpu=5 s=681] p1 syscall 74 n239
+[bp t=7 cpu=5 s=682] p1 syscall 74 n240
+[bp t=7 cpu=5 s=683] p1 mtrap 15 n43
+[bp t=7 cpu=5 s=684] p1 mtrap 89 n44
+[bp t=7 cpu=5 s=685] p1 mtrap 15 n45
+[bp t=7 cpu=5 s=686] p1 mtrap 47 n46
+[bp t=7 cpu=5 s=687] p1 mtrap 15 n47
+[bp t=7 cpu=5 s=688] p1 syscall 74 n241
+[bp t=7 cpu=5 s=689] p1 mtrap 14 n48
+[bp t=7 cpu=5 s=690] p1 mtrap 14 n49
+[bp t=7 cpu=5 s=691] p1 mtrap 14 n50
+[bp t=7 cpu=5 s=692] p1 mtrap 14 n51
+[bp t=7 cpu=5 s=693] p1 mtrap 14 n52
+[bp t=7 cpu=5 s=694] p1 mtrap 14 n53
+[bp t=7 cpu=5 s=695] p1 mtrap 14 n54
+[bp t=7 cpu=5 s=696] p1 mtrap 14 n55
+[bp t=7 cpu=5 s=697] p1 syscall 535 n242
+[bp t=7 cpu=5 s=698] p1 syscall 327 n243
+[bp t=7 cpu=5 s=699] p1 mtrap 15 n56
+[bp t=7 cpu=5 s=700] p1 syscall 74 n244
+[bp t=7 cpu=5 s=701] p1 syscall 74 n245
+[bp t=7 cpu=5 s=702] p1 mtrap 47 n57
+[bp t=7 cpu=5 s=703] p1 mtrap 47 n58
+[bp t=7 cpu=5 s=704] p1 mtrap 14 n59
+[bp t=7 cpu=5 s=705] p1 mtrap 14 n60
+[bp t=7 cpu=5 s=706] p1 syscall 74 n246
+[bp t=7 cpu=5 s=707] p1 mtrap 15 n61
+[bp t=7 cpu=5 s=708] p1 mtrap 15 n62
+[bp t=7 cpu=5 s=709] p1 syscall 74 n247
+[bp t=7 cpu=5 s=710] p1 mtrap 15 n63
+[bp t=7 cpu=5 s=711] p1 syscall 74 n248
+[bp t=7 cpu=5 s=712] p1 syscall 74 n249
+[bp t=7 cpu=5 s=713] p1 mtrap 14 n64
+[bp t=7 cpu=5 s=714] p1 mtrap 14 n65
+[bp t=7 cpu=5 s=715] p1 sysctl 0 3 -1 n250
+[bp t=7 cpu=5 s=716] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n13
+[bp t=7 cpu=5 s=717] sysctl geometry ok
+[bp t=7 cpu=5 s=718] sysctl oid name2oid
+[bp t=7 cpu=5 s=719] sysctl handler done
+[bp t=7 cpu=5 s=720] p1 sysctl 1 163 -1 n251
+[bp t=7 cpu=5 s=721] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n14
+[bp t=7 cpu=5 s=722] sysctl geometry ok
+[bp t=7 cpu=5 s=723] sysctl oid osproductversion
+[bp t=7 cpu=5 s=724] sysctl handler done
+[bp t=7 cpu=5 s=725] p1 sysctl 0 3 -1 n252
+[bp t=7 cpu=5 s=726] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n15
+[bp t=7 cpu=5 s=727] sysctl geometry ok
+[bp t=7 cpu=5 s=728] sysctl oid name2oid
+[bp t=7 cpu=5 s=729] sysctl handler done
+[bp t=7 cpu=5 s=730] p1 sysctl 1 165 -1 n253
+[bp t=7 cpu=5 s=731] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n16
+[bp t=7 cpu=5 s=732] sysctl geometry ok
+[bp t=7 cpu=5 s=733] sysctl oid iossupportversion
+[bp t=7 cpu=5 s=734] sysctl handler done
+[bp t=7 cpu=5 s=735] p1 sysctl 0 3 -1 n254
+[bp t=7 cpu=5 s=736] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n17
+[bp t=7 cpu=5 s=737] sysctl geometry ok
+[bp t=7 cpu=5 s=738] sysctl oid name2oid
+[bp t=7 cpu=5 s=739] sysctl handler done
+[bp t=7 cpu=5 s=740] p1 sysctl 1 163 -1 n255
+[bp t=7 cpu=5 s=741] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n18
+[bp t=7 cpu=5 s=742] sysctl geometry ok
+[bp t=7 cpu=5 s=743] sysctl oid osproductversion
+[bp t=7 cpu=5 s=744] sysctl handler done
+[bp t=7 cpu=5 s=745] p1 sysctl 0 3 -1 n256
+[bp t=7 cpu=5 s=746] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n19
+[bp t=7 cpu=5 s=747] sysctl geometry ok
+[bp t=7 cpu=5 s=748] sysctl oid name2oid
+[bp t=7 cpu=5 s=749] sysctl handler done
+[bp t=7 cpu=5 s=750] p1 sysctl 1 166 -1 n257
+[bp t=7 cpu=5 s=751] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n20
+[bp t=7 cpu=5 s=752] sysctl geometry ok
+[bp t=7 cpu=5 s=753] sysctl oid osvariant_status
+[bp t=7 cpu=5 s=754] sysctl handler done
+[bp t=7 cpu=5 s=755] p1 syscall 33 n258
+[bp t=7 cpu=5 s=756] p1 sysctl 0 3 -1 n259
+[bp t=7 cpu=5 s=757] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n21
+[bp t=7 cpu=5 s=758] sysctl geometry ok
+[bp t=7 cpu=5 s=759] sysctl oid name2oid
+[bp t=7 cpu=5 s=760] sysctl handler done
+[bp t=7 cpu=5 s=761] p1 sysctl 6 139 -1 n260
+[bp t=7 cpu=5 s=762] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n22
+[bp t=7 cpu=5 s=763] sysctl geometry ok
+[bp t=7 cpu=5 s=764] sysctl oid ephemeral_storage
+[bp t=7 cpu=5 s=765] sysctl handler done
+[bp t=7 cpu=5 s=766] p1 syscall 483 n261
+[bp t=7 cpu=5 s=767] p1 syscall 398 n262
+[bp t=7 cpu=5 s=768] p1 syscall 33 n263
+[bp t=7 cpu=5 s=769] p1 syscall 33 n264
+[bp t=7 cpu=5 s=770] p1 syscall 33 n265
+[bp t=7 cpu=5 s=771] p1 syscall 33 n266
+[bp t=7 cpu=5 s=772] p1 syscall 33 n267
+[bp t=7 cpu=5 s=773] p1 mtrap 29 n66
+[bp t=7 cpu=5 s=774] p1 mtrap 47 n67
+[bp t=7 cpu=5 s=775] p1 mtrap 18 n68
+[bp t=7 cpu=5 s=776] p1 mtrap 24 n69
+[bp t=7 cpu=5 s=777] p1 mtrap 47 n70
+[bp t=7 cpu=5 s=778] p1 mtrap 47 n71
+[bp t=7 cpu=5 s=779] p1 syscall 170 n268
+[bp t=7 cpu=5 s=780] p1 syscall 170 n269
+[bp t=7 cpu=5 s=781] p1 syscall 74 n270
+[bp t=7 cpu=5 s=782] p1 syscall 74 n271
+[bp t=7 cpu=5 s=783] p1 mtrap 14 n72
+[bp t=7 cpu=5 s=784] p1 mtrap 14 n73
+[bp t=7 cpu=5 s=785] p1 mtrap 15 n74
+[bp t=7 cpu=5 s=786] p1 mtrap 12 n75
+[bp t=7 cpu=5 s=787] p1 mtrap 14 n76
+[bp t=7 cpu=5 s=788] p1 mtrap 14 n77
+[bp t=7 cpu=5 s=789] p1 mtrap 14 n78
+[bp t=7 cpu=5 s=790] p1 mtrap 14 n79
+[bp t=7 cpu=5 s=791] p1 mtrap 14 n80
+[bp t=7 cpu=5 s=792] p1 mtrap 14 n81
+[bp t=7 cpu=5 s=793] p1 mtrap 14 n82
+[bp t=7 cpu=5 s=794] p1 mtrap 14 n83
+[bp t=7 cpu=5 s=795] p1 mtrap 14 n84
+[bp t=7 cpu=5 s=796] p1 mtrap 14 n85
+[bp t=7 cpu=5 s=797] p1 mtrap 14 n86
+[bp t=7 cpu=5 s=798] p1 mtrap 14 n87
+[bp t=7 cpu=5 s=799] p1 mtrap 14 n88
+[bp t=7 cpu=5 s=800] p1 mtrap 14 n89
+[bp t=7 cpu=5 s=801] p1 mtrap 14 n90
+[bp t=7 cpu=5 s=802] p1 mtrap 14 n91
+[bp t=7 cpu=5 s=803] p1 mtrap 14 n92
+[bp t=7 cpu=5 s=804] p1 mtrap 14 n93
+[bp t=7 cpu=5 s=805] p1 mtrap 14 n94
+[bp t=7 cpu=5 s=806] p1 mtrap 14 n95
+[bp t=7 cpu=5 s=807] p1 syscall 327 n272
+[bp t=7 cpu=5 s=808] p1 syscall 169 n273
+[bp t=7 cpu=5 s=809] p1 syscall 327 n274
+[bp t=7 cpu=5 s=810] p1 syscall 169 n275
+[bp t=7 cpu=5 s=811] p1 syscall 54 n276
+[bp t=7 cpu=5 s=812] p1 syscall 54 n277
+[bp t=7 cpu=5 s=813] p1 syscall 54 n278
+[bp t=7 cpu=5 s=814] p1 syscall 54 n279
+[bp t=7 cpu=5 s=815] p1 syscall 169 n280
+[bp t=7 cpu=5 s=816] p1 syscall 169 n281
+[bp t=7 cpu=5 s=817] p1 mtrap 15 n96
+[bp t=7 cpu=5 s=818] p1 syscall 74 n282
+[bp t=7 cpu=5 s=819] p1 syscall 74 n283
+[bp t=7 cpu=5 s=820] p1 syscall 74 n284
+[bp t=7 cpu=5 s=821] p1 syscall 74 n285
+[bp t=7 cpu=5 s=822] p1 syscall 75 n286
+[bp t=7 cpu=5 s=823] p1 syscall 74 n287
+[bp t=7 cpu=5 s=824] p1 syscall 75 n288
+[bp t=7 cpu=5 s=825] p1 syscall 75 n289
+[bp t=7 cpu=5 s=826] p1 syscall 169 n290
+[bp t=7 cpu=5 s=827] p1 syscall 169 n291
+[bp t=7 cpu=5 s=828] p1 syscall 327 n292
+[bp t=7 cpu=5 s=829] p1 mtrap 15 n97
+[bp t=7 cpu=5 s=830] p1 mtrap 12 n98
+[bp t=7 cpu=5 s=831] p1 mtrap 14 n99
+[bp t=7 cpu=5 s=832] p1 mtrap 14 n100
+[bp t=7 cpu=5 s=833] p1 sysctl 0 3 -1 n293
+[bp t=7 cpu=5 s=834] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n23
+[bp t=7 cpu=5 s=835] sysctl geometry ok
+[bp t=7 cpu=5 s=836] sysctl oid name2oid
+[bp t=7 cpu=5 s=837] sysctl handler done
+[bp t=7 cpu=5 s=838] p1 sysctl 1 144 -1 n294
+[bp t=7 cpu=5 s=839] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n24
+[bp t=7 cpu=5 s=840] sysctl geometry ok
+[bp t=7 cpu=5 s=841] sysctl oid initproc_spawned
+[bp t=7 cpu=5 s=842] sysctl handler done
+[bp t=7 cpu=5 s=843] p1 syscall 54 n295
+[bp t=7 cpu=5 s=844] p1 syscall 54 n296
+[bp t=7 cpu=5 s=845] p1 mtrap 29 n101
+[bp t=7 cpu=5 s=846] p1 syscall 5 n297
+[bp t=7 cpu=5 s=847] p1 syscall 90 n298
+[bp t=7 cpu=5 s=848] p1 syscall 6 n299
+[bp t=7 cpu=5 s=849] p1 syscall 5 n300
+[bp t=7 cpu=5 s=850] p1 syscall 90 n301
+[bp t=7 cpu=5 s=851] p1 syscall 6 n302
+[bp t=7 cpu=5 s=852] p1 syscall 5 n303
+[bp t=7 cpu=5 s=853] p1 syscall 90 n304
+[bp t=7 cpu=5 s=854] p1 syscall 6 n305
+[bp t=7 cpu=5 s=855] p1 sysctl 0 3 -1 n306
+[bp t=7 cpu=5 s=856] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n25
+[bp t=7 cpu=5 s=857] sysctl geometry ok
+[bp t=7 cpu=5 s=858] sysctl oid name2oid
+[bp t=7 cpu=5 s=859] sysctl handler done
+[bp t=7 cpu=5 s=860] p1 sysctl 1 168 -1 n307
+[bp t=7 cpu=5 s=861] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n26
+[bp t=7 cpu=5 s=862] sysctl geometry ok
+[bp t=7 cpu=5 s=863] sysctl oid bootargs
+[bp t=7 cpu=5 s=864] sysctl handler done
+[bp t=7 cpu=5 s=865] p1 sysctl 0 3 -1 n308
+[bp t=7 cpu=5 s=866] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n27
+[bp t=7 cpu=5 s=867] sysctl geometry ok
+[bp t=7 cpu=5 s=868] sysctl oid name2oid
+[bp t=7 cpu=5 s=869] sysctl handler done
+[bp t=7 cpu=5 s=870] p1 sysctl 1 168 -1 n309
+[bp t=7 cpu=5 s=871] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n28
+[bp t=7 cpu=5 s=872] sysctl geometry ok
+[bp t=7 cpu=5 s=873] sysctl oid bootargs
+[bp t=7 cpu=5 s=874] sysctl handler done
+[bp t=7 cpu=5 s=875] p1 sysctl 0 3 -1 n310
+[bp t=7 cpu=5 s=876] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n29
+[bp t=7 cpu=5 s=877] sysctl geometry ok
+[bp t=7 cpu=5 s=878] sysctl oid name2oid
+[bp t=7 cpu=5 s=879] sysctl handler done
+[bp t=7 cpu=5 s=880] p1 sysctl 1 168 -1 n311
+[bp t=7 cpu=5 s=881] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n30
+[bp t=7 cpu=5 s=882] sysctl geometry ok
+[bp t=7 cpu=5 s=883] sysctl oid bootargs
+[bp t=7 cpu=5 s=884] sysctl handler done
+[bp t=7 cpu=5 s=885] p1 syscall 74 n312
+[bp t=7 cpu=5 s=886] p1 syscall 74 n313
+[bp t=7 cpu=5 s=887] p1 syscall 74 n314
+[bp t=7 cpu=5 s=888] p1 syscall 75 n315
+[bp t=7 cpu=5 s=889] p1 syscall 74 n316
+[bp t=7 cpu=5 s=890] p1 syscall 74 n317
+[bp t=7 cpu=5 s=891] p1 syscall 74 n318
+[bp t=7 cpu=5 s=892] p1 syscall 75 n319
+[bp t=7 cpu=5 s=893] p1 syscall 74 n320
+[bp t=7 cpu=5 s=894] p1 syscall 74 n321
+[bp t=7 cpu=5 s=895] p1 syscall 74 n322
+[bp t=7 cpu=5 s=896] p1 syscall 74 n323
+[bp t=7 cpu=5 s=897] p1 syscall 74 n324
+[bp t=7 cpu=5 s=898] p1 sysctl 0 3 -1 n325
+[bp t=7 cpu=5 s=899] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n31
+[bp t=7 cpu=5 s=900] sysctl geometry ok
+[bp t=7 cpu=5 s=901] sysctl oid name2oid
+[bp t=7 cpu=5 s=902] sysctl handler done
+[bp t=7 cpu=5 s=903] p1 sysctl 6 138 -1 n326
+[bp t=7 cpu=5 s=904] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n32
+[bp t=7 cpu=5 s=905] sysctl geometry ok
+[bp t=7 cpu=5 s=906] sysctl oid osenvironment
+[bp t=7 cpu=5 s=907] sysctl handler done
+[bp t=7 cpu=5 s=908] p1 syscall 340 n327
+[bp t=7 cpu=5 s=909] p1 syscall 74 n328
+[bp t=7 cpu=5 s=910] p1 syscall 33 n329
+[bp t=7 cpu=5 s=911] p1 syscall 327 n330
+[bp t=7 cpu=5 s=912] p1 syscall 398 n331
+[bp t=7 cpu=5 s=913] p1 syscall 327 n332
+[bp t=7 cpu=5 s=914] p1 syscall 398 n333
+[bp t=7 cpu=5 s=915] p1 syscall 5 n334
+[bp t=7 cpu=5 s=916] p1 syscall 41 n335
+[bp t=7 cpu=5 s=917] p1 syscall 6 n336
+[bp t=7 cpu=5 s=918] p1 syscall 368 n337
+[bp t=7 cpu=5 s=919] p1 syscall 367 n338
+[bp t=7 cpu=5 s=920] p1 syscall 368 n339
+[bp t=7 cpu=5 s=921] p1 syscall 374 n340
+[bp t=7 cpu=5 s=922] p1 syscall 374 n341
+[bp t=7 cpu=5 s=923] p1 mtrap 47 n102
+[bp t=7 cpu=5 s=924] p1 syscall 374 n342
+[bp t=7 cpu=5 s=925] p1 syscall 375 n343
+[bp t=7 cpu=4 s=926] p1 syscall 372 n344
+[bp t=7 cpu=4 s=927] p1 write fd3 n345
+[bp t=7 cpu=4 s=928] p1 fd3 vnode path=/dev/console err=0 tid=330
+[bp t=7 cpu=5 s=929] p1 sysctl 1 66 -1 n346
+[bp t=7 cpu=5 s=930] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n33
+[bp t=7 cpu=5 s=931] sysctl geometry ok
+[bp t=7 cpu=5 s=932] sysctl oid safeboot
+[bp t=7 cpu=5 s=933] sysctl handler done
+[bp t=7 cpu=5 s=934] p1 sysctl 0 3 -1 n347
+[bp t=7 cpu=5 s=935] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n34
+[bp t=7 cpu=5 s=936] sysctl geometry ok
+[bp t=7 cpu=5 s=937] sysctl oid name2oid
+[bp t=7 cpu=5 s=938] sysctl handler done
+[bp t=7 cpu=5 s=939] p1 sysctl 1 228 -1 n348
+[bp t=7 cpu=5 s=940] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n35
+[bp t=7 cpu=5 s=941] sysctl geometry ok
+[bp t=7 cpu=5 s=942] sysctl oid minimalboot
+[bp t=7 cpu=5 s=943] sysctl handler done
+[bp t=7 cpu=5 s=944] p1 sysctl 0 3 -1 n349
+[bp t=7 cpu=5 s=945] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n36
+[bp t=7 cpu=5 s=946] sysctl geometry ok
+[bp t=7 cpu=5 s=947] sysctl oid name2oid
+[bp t=7 cpu=5 s=948] sysctl handler done
+[bp t=7 cpu=5 s=949] p1 sysctl 1 2 -1 n350
+[bp t=7 cpu=5 s=950] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n37
+[bp t=7 cpu=5 s=951] sysctl geometry ok
+[bp t=7 cpu=5 s=952] sysctl oid osrelease
+[bp t=7 cpu=5 s=953] sysctl handler done
+[bp t=7 cpu=5 s=954] p1 sysctl 0 3 -1 n351
+[bp t=7 cpu=5 s=955] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n38
+[bp t=7 cpu=5 s=956] sysctl geometry ok
+[bp t=7 cpu=5 s=957] sysctl oid name2oid
+[bp t=7 cpu=5 s=958] sysctl handler done
+[bp t=7 cpu=5 s=959] p1 sysctl 1 271 -1 n352
+[bp t=7 cpu=5 s=960] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n39
+[bp t=7 cpu=5 s=961] sysctl geometry ok
+[bp t=7 cpu=5 s=962] sysctl oid serverperfmode
+[bp t=7 cpu=5 s=963] sysctl handler done
+[bp t=7 cpu=5 s=964] p1 sysctl 0 3 -1 n353
+[bp t=7 cpu=5 s=965] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n40
+[bp t=7 cpu=5 s=966] sysctl geometry ok
+[bp t=7 cpu=5 s=967] sysctl oid name2oid
+[bp t=7 cpu=5 s=968] sysctl handler done
+[bp t=7 cpu=5 s=969] p1 sysctl 1 271 -1 n354
+[bp t=7 cpu=5 s=970] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n41
+[bp t=7 cpu=5 s=971] sysctl geometry ok
+[bp t=7 cpu=5 s=972] sysctl oid serverperfmode
+[bp t=7 cpu=5 s=973] sysctl handler done
+[bp t=7 cpu=5 s=974] p1 syscall 483 n356
+[bp t=7 cpu=4 s=975] p1 syscall 368 n355
+[bp t=7 cpu=5 s=976] p1 sysctl 0 3 -1 n357
+[bp t=7 cpu=5 s=977] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n42
+[bp t=7 cpu=5 s=978] sysctl geometry ok
+[bp t=7 cpu=5 s=979] sysctl oid name2oid
+[bp t=7 cpu=5 s=980] sysctl handler done
+[bp t=7 cpu=5 s=981] p1 sysctl 1 6 -1 n358
+[bp t=7 cpu=5 s=982] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n43
+[bp t=7 cpu=5 s=983] sysctl geometry ok
+[bp t=7 cpu=5 s=984] sysctl oid maxproc
+[bp t=7 cpu=5 s=985] sysctl handler done
+[bp t=7 cpu=5 s=986] p1 syscall 340 n359
+[bp t=7 cpu=5 s=987] p1 syscall 375 n360
+[bp t=7 cpu=5 s=988] p1 syscall 340 n361
+[bp t=7 cpu=3 s=989] p1 write fd3 n362
+[bp t=7 cpu=5 s=990] p1 sysctl 0 3 -1 n363
+[bp t=7 cpu=5 s=991] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n44
+[bp t=7 cpu=5 s=992] sysctl geometry ok
+[bp t=7 cpu=3 s=993] p1 write fd3 n364
+[bp t=7 cpu=5 s=994] sysctl oid name2oid
+[bp t=7 cpu=3 s=995] p1 syscall 368 n365
+[bp t=7 cpu=5 s=996] sysctl handler done
+[bp t=7 cpu=5 s=997] p1 sysctl 1 168 -1 n366
+[bp t=7 cpu=5 s=998] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n45
+[bp t=7 cpu=5 s=999] sysctl geometry ok
+[bp t=7 cpu=5 s=1000] sysctl oid bootargs
+[bp t=7 cpu=5 s=1001] sysctl handler done
+[bp t=7 cpu=5 s=1002] p1 sysctl 0 3 -1 n367
+[bp t=7 cpu=5 s=1003] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n46
+[bp t=7 cpu=5 s=1004] sysctl geometry ok
+[bp t=7 cpu=5 s=1005] sysctl oid name2oid
+[bp t=7 cpu=5 s=1006] sysctl handler done
+[bp t=7 cpu=5 s=1007] p1 sysctl 1 168 -1 n368
+[bp t=7 cpu=5 s=1008] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n47
+[bp t=7 cpu=5 s=1009] sysctl geometry ok
+[bp t=7 cpu=5 s=1010] sysctl oid bootargs
+[bp t=7 cpu=5 s=1011] sysctl handler done
+[bp t=7 cpu=5 s=1012] p1 sysctl 0 3 -1 n369
+[bp t=7 cpu=5 s=1013] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n48
+[bp t=7 cpu=5 s=1014] sysctl geometry ok
+[bp t=7 cpu=5 s=1015] sysctl oid name2oid
+[bp t=7 cpu=5 s=1016] sysctl handler done
+[bp t=7 cpu=5 s=1017] p1 sysctl 1 168 -1 n370
+[bp t=7 cpu=5 s=1018] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n49
+[bp t=7 cpu=5 s=1019] sysctl geometry ok
+[bp t=7 cpu=5 s=1020] sysctl oid bootargs
+[bp t=7 cpu=5 s=1021] sysctl handler done
+[bp t=7 cpu=5 s=1022] p1 syscall 340 n371
+[bp t=7 cpu=5 s=1023] p1 syscall 375 n372
+[bp t=7 cpu=5 s=1024] p1 syscall 446 n373
+[bp t=7 cpu=5 s=1025] p1 syscall 340 n374
+[bp t=7 cpu=4 s=1026] p1 write fd3 n375
+[bp t=7 cpu=5 s=1027] p1 syscall 147 n376
+[bp t=7 cpu=4 s=1028] p1 write fd3 n377
+[bp t=7 cpu=5 s=1029] p1 syscall 12 n378
+[bp t=7 cpu=4 s=1030] p1 syscall 368 n379
+[bp t=7 cpu=5 s=1031] p1 syscall 50 n380
+[bp t=7 cpu=5 s=1032] p1 syscall 46 n381
+[bp t=7 cpu=5 s=1033] p1 syscall 46 n382
+[bp t=7 cpu=5 s=1034] p1 syscall 46 n383
+[bp t=7 cpu=5 s=1035] p1 syscall 46 n384
+[bp t=7 cpu=5 s=1036] p1 syscall 46 n385
+[bp t=7 cpu=5 s=1037] p1 syscall 46 n386
+[bp t=7 cpu=5 s=1038] p1 syscall 46 n387
+[bp t=7 cpu=5 s=1039] p1 syscall 46 n388
+[bp t=7 cpu=5 s=1040] p1 syscall 46 n389
+[bp t=7 cpu=5 s=1041] p1 syscall 46 n390
+[bp t=7 cpu=5 s=1042] p1 syscall 46 n391
+[bp t=7 cpu=5 s=1043] p1 syscall 46 n392
+[bp t=7 cpu=5 s=1044] p1 syscall 46 n393
+[bp t=7 cpu=5 s=1045] p1 syscall 46 n394
+[bp t=7 cpu=5 s=1046] p1 syscall 46 n395
+[bp t=7 cpu=5 s=1047] p1 syscall 46 n396
+[bp t=7 cpu=5 s=1048] p1 syscall 46 n397
+[bp t=7 cpu=5 s=1049] p1 syscall 46 n398
+[bp t=7 cpu=5 s=1050] p1 syscall 46 n399
+[bp t=7 cpu=5 s=1051] p1 syscall 46 n400
+[bp t=7 cpu=5 s=1052] p1 syscall 46 n401
+[bp t=7 cpu=5 s=1053] p1 mtrap 47 n103
+[bp t=7 cpu=5 s=1054] p1 mtrap 24 n104
+[bp t=7 cpu=5 s=1055] p1 mtrap 47 n105
+[bp t=7 cpu=5 s=1056] p1 syscall 358 n402
+[bp t=7 cpu=5 s=1057] p1 syscall 428 n403
+[bp t=7 cpu=5 s=1058] p1 syscall 24 n404
+[bp t=7 cpu=5 s=1059] p1 syscall 25 n405
+[bp t=7 cpu=5 s=1060] p1 syscall 43 n406
+[bp t=7 cpu=5 s=1061] p1 syscall 25 n407
+[bp t=7 cpu=5 s=1062] p1 syscall 43 n408
+[bp t=7 cpu=5 s=1063] p1 syscall 357 n409
+P1 BLOCK n=6 cpu=4 why=0 taken=6 age_s=0 ev=fffffff560550f10 bt=fffffff00baf1838,fffffff00bfcbbd4,fffffff00bfca304,fffffff00bfc8e14,fffffff00c1903e0,fffffff00c665114
+[bp t=7 cpu=5 s=1064] p1 syscall 336 n410
+[bp t=7 cpu=5 s=1065] p1 syscall 374 n411
+[bp t=7 cpu=5 s=1066] p1 syscall 322 n412
+[bp t=7 cpu=3 s=1067] p1 syscall 375 n413
+[bp t=7 cpu=3 s=1068] p1 syscall 368 n414
+[bp t=7 cpu=1 s=1069] p1 syscall 372 n415
+[bp t=7 cpu=1 s=1070] p1 syscall 36 n416
+[bp t=7 cpu=1 s=1071] p1 syscall 368 n417
+[bp t=7 cpu=5 s=1072] p1 mtrap 19 n106
+[bp t=7 cpu=5 s=1073] p1 syscall 336 n418
+[bp t=7 cpu=5 s=1074] p1 syscall 340 n419
+[bp t=7 cpu=5 s=1075] p1 syscall 375 n420
+[bp t=7 cpu=5 s=1076] p1 mtrap 24 n107
+[bp t=7 cpu=5 s=1077] p1 syscall 374 n421
+[bp t=7 cpu=4 s=1078] p1 write fd3 n422
+[bp t=7 cpu=4 s=1079] p1 syscall 368 n423
+[bp t=7 cpu=4 s=1080] p1 mtrap 24 n108
+[bp t=7 cpu=4 s=1081] p1 syscall 374 n424
+[bp t=7 cpu=5 s=1082] p1 mtrap 76 n109
+[bp t=7 cpu=4 s=1083] p1 mtrap 77 n110
+[bp t=7 cpu=4 s=1084] p1 syscall 368 n425
+[bp t=7 cpu=5 s=1085] p1 mtrap 19 n111
+[bp t=7 cpu=5 s=1086] p1 syscall 340 n426
+[bp t=7 cpu=5 s=1087] p1 syscall 375 n427
+[bp t=7 cpu=5 s=1088] p1 mtrap 29 n112
+[bp t=7 cpu=3 s=1089] p1 write fd3 n428
+[bp t=7 cpu=3 s=1090] p1 syscall 368 n429
+[bp t=7 cpu=5 s=1091] p1 mtrap 47 n113
+[bp t=7 cpu=5 s=1092] p1 mtrap 29 n114
+[bp t=7 cpu=5 s=1093] p1 mtrap 47 n115
+[bp t=7 cpu=5 s=1094] p1 mtrap 18 n116
+[bp t=7 cpu=5 s=1095] p1 mtrap 47 n117
+[bp t=7 cpu=5 s=1096] p1 mtrap 29 n118
+[bp t=7 cpu=5 s=1097] p1 mtrap 47 n119
+[bp t=7 cpu=5 s=1098] p1 mtrap 18 n120
+[bp t=7 cpu=5 s=1099] p1 mtrap 16 n121
+[bp t=7 cpu=5 s=1100] p1 mtrap 47 n122
+[bp t=7 cpu=5 s=1101] p1 sysctl 0 3 -1 n430
+[bp t=7 cpu=5 s=1102] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n50
+[bp t=7 cpu=5 s=1103] sysctl geometry ok
+[bp t=7 cpu=5 s=1104] sysctl oid name2oid
+[bp t=7 cpu=5 s=1105] sysctl handler done
+[bp t=7 cpu=5 s=1106] p1 sysctl 1 10 -1 n431
+[bp t=7 cpu=5 s=1107] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n51
+[bp t=7 cpu=5 s=1108] sysctl geometry ok
+[bp t=7 cpu=5 s=1109] sysctl oid hostname
+[bp t=7 cpu=5 s=1110] sysctl handler done
+[bp t=7 cpu=5 s=1111] p1 syscall 5 n432
+[bp t=7 cpu=5 s=1112] p1 syscall 339 n433
+[bp t=7 cpu=5 s=1113] p1 syscall 3 n434
+[bp t=7 cpu=5 s=1114] p1 syscall 75 n435
+[bp t=7 cpu=5 s=1115] p1 syscall 6 n436
+[bp t=7 cpu=5 s=1116] p1 sysctl 0 3 -1 n437
+[bp t=7 cpu=5 s=1117] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n52
+[bp t=7 cpu=5 s=1118] sysctl geometry ok
+[bp t=7 cpu=5 s=1119] sysctl oid name2oid
+[bp t=7 cpu=5 s=1120] sysctl handler done
+[bp t=7 cpu=5 s=1121] p1 sysctl 1 164 -1 n438
+[bp t=7 cpu=5 s=1122] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n53
+[bp t=7 cpu=5 s=1123] sysctl geometry ok
+[bp t=7 cpu=5 s=1124] sysctl oid osreleasetype
+[bp t=7 cpu=5 s=1125] sysctl handler done
+[bp t=7 cpu=5 s=1126] p1 sysctl 0 3 -1 n439
+[bp t=7 cpu=5 s=1127] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n54
+[bp t=7 cpu=5 s=1128] sysctl geometry ok
+[bp t=7 cpu=5 s=1129] sysctl oid name2oid
+[bp t=7 cpu=5 s=1130] sysctl handler done
+[bp t=7 cpu=5 s=1131] p1 sysctl 1 164 -1 n440
+[bp t=7 cpu=5 s=1132] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n55
+[bp t=7 cpu=5 s=1133] sysctl geometry ok
+[bp t=7 cpu=5 s=1134] sysctl oid osreleasetype
+[bp t=7 cpu=5 s=1135] sysctl handler done
+[bp t=7 cpu=5 s=1136] p1 sysctl 0 3 -1 n441
+[bp t=7 cpu=5 s=1137] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n56
+[bp t=7 cpu=5 s=1138] sysctl geometry ok
+[bp t=7 cpu=5 s=1139] sysctl oid name2oid
+[bp t=7 cpu=5 s=1140] sysctl handler done
+[bp t=7 cpu=5 s=1141] p1 sysctl 1 163 -1 n442
+[bp t=7 cpu=5 s=1142] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n57
+[bp t=7 cpu=5 s=1143] sysctl geometry ok
+[bp t=7 cpu=5 s=1144] sysctl oid osproductversion
+[bp t=7 cpu=5 s=1145] sysctl handler done
+[bp t=7 cpu=5 s=1146] p1 sysctl 0 3 -1 n443
+[bp t=7 cpu=5 s=1147] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n58
+[bp t=7 cpu=5 s=1148] sysctl geometry ok
+[bp t=7 cpu=5 s=1149] sysctl oid name2oid
+[bp t=7 cpu=5 s=1150] sysctl handler done
+[bp t=7 cpu=5 s=1151] p1 sysctl 1 163 -1 n444
+[bp t=7 cpu=5 s=1152] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n59
+[bp t=7 cpu=5 s=1153] sysctl geometry ok
+[bp t=7 cpu=5 s=1154] sysctl oid osproductversion
+[bp t=7 cpu=5 s=1155] sysctl handler done
+[bp t=7 cpu=5 s=1156] p1 sysctl 0 3 -1 n445
+[bp t=7 cpu=5 s=1157] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n60
+[bp t=7 cpu=5 s=1158] sysctl geometry ok
+[bp t=7 cpu=5 s=1159] sysctl oid name2oid
+[bp t=7 cpu=5 s=1160] sysctl handler done
+[bp t=7 cpu=5 s=1161] p1 sysctl 1 65 -1 n446
+[bp t=7 cpu=5 s=1162] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n61
+[bp t=7 cpu=5 s=1163] sysctl geometry ok
+[bp t=7 cpu=5 s=1164] sysctl oid osversion
+[bp t=7 cpu=5 s=1165] sysctl handler done
+[bp t=7 cpu=5 s=1166] p1 sysctl 0 3 -1 n447
+[bp t=7 cpu=5 s=1167] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n62
+[bp t=7 cpu=5 s=1168] sysctl geometry ok
+[bp t=7 cpu=5 s=1169] sysctl oid name2oid
+[bp t=7 cpu=5 s=1170] sysctl handler done
+[bp t=7 cpu=5 s=1171] p1 sysctl 1 65 -1 n448
+[bp t=7 cpu=5 s=1172] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n63
+[bp t=7 cpu=5 s=1173] sysctl geometry ok
+[bp t=7 cpu=5 s=1174] sysctl oid osversion
+[bp t=7 cpu=5 s=1175] sysctl handler done
+[bp t=7 cpu=5 s=1176] p1 sysctl 0 3 -1 n449
+[bp t=7 cpu=5 s=1177] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n64
+[bp t=7 cpu=5 s=1178] sysctl geometry ok
+[bp t=7 cpu=5 s=1179] sysctl oid name2oid
+[bp t=7 cpu=5 s=1180] sysctl handler done
+[bp t=7 cpu=5 s=1181] p1 sysctl 1 165 -1 n450
+[bp t=7 cpu=5 s=1182] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n65
+[bp t=7 cpu=5 s=1183] sysctl geometry ok
+[bp t=7 cpu=5 s=1184] sysctl oid iossupportversion
+[bp t=7 cpu=5 s=1185] sysctl handler done
+[bp t=7 cpu=5 s=1186] p1 sysctl 0 3 -1 n451
+[bp t=7 cpu=5 s=1187] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n66
+[bp t=7 cpu=5 s=1188] sysctl geometry ok
+[bp t=7 cpu=5 s=1189] sysctl oid name2oid
+[bp t=7 cpu=5 s=1190] sysctl handler done
+[bp t=7 cpu=5 s=1191] p1 sysctl 1 165 -1 n452
+[bp t=7 cpu=5 s=1192] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n67
+[bp t=7 cpu=5 s=1193] sysctl geometry ok
+[bp t=7 cpu=5 s=1194] sysctl oid iossupportversion
+[bp t=7 cpu=5 s=1195] sysctl handler done
+[bp t=7 cpu=5 s=1196] p1 syscall 5 n453
+[bp t=7 cpu=5 s=1197] p1 syscall 97 n454
+[bp t=7 cpu=5 s=1198] p1 syscall 54 n455
+[bp t=7 cpu=5 s=1199] p1 syscall 54 n456
+[bp t=7 cpu=5 s=1200] p1 syscall 54 n457
+[bp t=7 cpu=5 s=1201] p1 syscall 6 n458
+[bp t=7 cpu=5 s=1202] p1 syscall 97 n459
+[bp t=7 cpu=5 s=1203] p1 syscall 54 n460
+[bp t=7 cpu=5 s=1204] p1 syscall 54 n461
+[bp t=7 cpu=5 s=1205] p1 syscall 6 n462
+[bp t=7 cpu=5 s=1206] p1 sysctl 0 3 -1 n463
+[bp t=7 cpu=5 s=1207] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n68
+[bp t=7 cpu=5 s=1208] sysctl geometry ok
+[bp t=7 cpu=5 s=1209] sysctl oid name2oid
+[bp t=7 cpu=5 s=1210] sysctl handler done
+[bp t=7 cpu=5 s=1211] p1 sysctl 1 40 -1 n464
+[bp t=7 cpu=5 s=1212] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n69
+[bp t=7 cpu=5 s=1213] sysctl geometry ok
+[bp t=7 cpu=5 s=1214] sysctl oid netboot
+[bp t=7 cpu=5 s=1215] sysctl handler done
+[bp t=7 cpu=5 s=1216] p1 sysctl 0 3 -1 n465
+[bp t=7 cpu=5 s=1217] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n70
+[bp t=7 cpu=5 s=1218] sysctl geometry ok
+[bp t=7 cpu=5 s=1219] sysctl oid name2oid
+[bp t=7 cpu=5 s=1220] sysctl handler done
+[bp t=7 cpu=5 s=1221] p1 sysctl 1 40 -1 n466
+[bp t=7 cpu=5 s=1222] sysctl geom try=1 own=00000000 self=0009922e lock=00000000 n71
+[bp t=7 cpu=5 s=1223] sysctl geometry ok
+[bp t=7 cpu=5 s=1224] sysctl oid netboot
+[bp t=7 cpu=5 s=1225] sysctl handler done
+[bp t=7 cpu=5 s=1226] p1 syscall 340 n467
+[bp t=7 cpu=5 s=1227] p1 syscall 375 n468
+[bp t=7 cpu=4 s=1228] p1 write fd3 n469
+[bp t=7 cpu=4 s=1229] p1 syscall 368 n470
+[bp t=7 cpu=5 s=1230] p1 mtrap 88 n123
+[bp t=7 cpu=5 s=1231] p1 syscall 375 n471
+[bp t=7 cpu=5 s=1232] p1 syscall 331 n472
+[bp t=7 cpu=5 s=1233] p1 mtrap 15 n124
+[bp t=7 cpu=3 s=1234] p1 syscall 375 n473
+[bp t=7 cpu=5 s=1235] p1 mtrap 14 n125
+[bp t=7 cpu=3 s=1236] p1 syscall 375 n474
+[bp t=7 cpu=3 s=1237] p1 syscall 345 n475
+[bp t=7 cpu=5 s=1238] p1 syscall 360 n476
+[bp t=7 cpu=3 s=1239] p1 sysctl 0 3 -1 n477
+[bp t=7 cpu=3 s=1240] sysctl geom try=1 own=00000000 self=0009922a lock=00000000 n72
+[bp t=7 cpu=3 s=1241] sysctl geometry ok
+[bp t=7 cpu=3 s=1242] sysctl oid name2oid
+[bp t=7 cpu=5 s=1243] p1 mtrap 47 n126
+[bp t=7 cpu=3 s=1244] sysctl handler done
+[bp t=7 cpu=3 s=1245] p1 sysctl 1 40 -1 n478
+[bp t=7 cpu=3 s=1246] sysctl geom try=1 own=00000000 self=0009922a lock=00000000 n73
+[bp t=7 cpu=6 s=1247] p1 syscall 372 n479
+[bp t=7 cpu=3 s=1248] sysctl geometry ok
+[bp t=7 cpu=5 s=1249] p1 syscall 423 n480
+[bp t=7 cpu=3 s=1250] sysctl oid netboot
+[bp t=7 cpu=6 s=1251] p1 syscall 329 n481
+[bp t=7 cpu=3 s=1252] sysctl handler done
+[bp t=7 cpu=6 s=1253] p1 syscall 410 n482
+[bp t=7 cpu=3 s=1254] p1 syscall 340 n483
+[bp t=7 cpu=3 s=1255] p1 syscall 375 n484
+[bp t=7 cpu=3 s=1256] p1 sysctl 0 3 -1 n485
+[bp t=7 cpu=3 s=1257] sysctl geom try=1 own=00000000 self=0009922a lock=00000000 n74
+[bp t=7 cpu=4 s=1258] p1 write fd3 n486
+[bp t=7 cpu=3 s=1259] sysctl geometry ok
+[bp t=7 cpu=3 s=1260] sysctl oid name2oid
+[bp t=7 cpu=4 s=1261] p1 syscall 368 n487
+[bp t=7 cpu=3 s=1262] sysctl handler done
+[bp t=7 cpu=3 s=1263] p1 sysctl 1 40 -1 n488
+[bp t=7 cpu=3 s=1264] sysctl geom try=1 own=00000000 self=0009922a lock=00000000 n75
+[bp t=7 cpu=3 s=1265] sysctl geometry ok
+[bp t=7 cpu=3 s=1266] sysctl oid netboot
+[bp t=7 cpu=3 s=1267] sysctl handler done
+[bp t=7 cpu=3 s=1268] p1 syscall 340 n489
+[bp t=7 cpu=3 s=1269] p1 syscall 375 n490
+[bp t=7 cpu=5 s=1270] p1 write fd3 n491
+[bp t=7 cpu=5 s=1271] p1 syscall 368 n492
+[bp t=7 cpu=3 s=1272] p1 mtrap 29 n127
+[bp t=7 cpu=3 s=1273] p1 mtrap 29 n128
+[bp t=7 cpu=3 s=1274] p1 mtrap 24 n129
+[bp t=7 cpu=3 s=1275] p1 mtrap 47 n130
+[bp t=7 cpu=3 s=1276] p1 mtrap 29 n131
+[bp t=7 cpu=3 s=1277] p1 mtrap 29 n132
+[bp t=7 cpu=3 s=1278] p1 mtrap 47 n133
+[bp t=7 cpu=3 s=1279] p1 spawn tid=331 n493 /sbin/mount
+[bp t=7 cpu=3 s=1280] p1 spawn ret err=0 rv=0 ch=2 tid=331
+[bp t=7 cpu=3 s=1281] p1 syscall 338 n494
+[bp t=7 cpu=3 s=1282] p1 mtrap 29 n134
+[bp t=7 cpu=3 s=1283] p1 mtrap 29 n135
+[bp t=7 cpu=3 s=1284] p1 mtrap 47 n136
+[bp t=7 cpu=3 s=1285] p1 syscall 336 n495
+[bp t=7 cpu=3 s=1286] p1 syscall 336 n496
+[bp t=7 cpu=3 s=1287] p1 syscall 336 n497
+[bp t=7 cpu=3 s=1288] p1 wait tid=331 n498 tgt=2 opt=0
+[bp t=7 cpu=5 s=1289] sysctl geometry ok
+[bp t=7 cpu=5 s=1290] sysctl oid name2oid
+[bp t=7 cpu=5 s=1291] sysctl handler done
+[bp t=7 cpu=5 s=1292] sysctl geometry ok
+[bp t=7 cpu=5 s=1293] sysctl oid lockdown_mode_state
+[bp t=7 cpu=5 s=1294] sysctl handler done
+[bp t=7 cpu=5 s=1295] sysctl geometry ok
+[bp t=7 cpu=5 s=1296] sysctl oid name2oid
+[bp t=7 cpu=5 s=1297] sysctl handler done
+[bp t=7 cpu=5 s=1298] sysctl geometry ok
+[bp t=7 cpu=5 s=1299] sysctl oid bootargs
+[bp t=7 cpu=5 s=1300] sysctl handler done
+[bp t=7 cpu=5 s=1301] sysctl geometry ok
+[bp t=7 cpu=5 s=1302] sysctl oid name2oid
+[bp t=7 cpu=5 s=1303] sysctl handler done
+[bp t=7 cpu=5 s=1304] sysctl geometry ok
+[bp t=7 cpu=5 s=1305] sysctl oid bootargs
+[bp t=7 cpu=5 s=1306] sysctl handler done
+P1 BLOCK n=17 cpu=3 why=0 taken=17 age_s=0 ev=fffffff4c6b6ef70 bt=fffffff00baf1838,fffffff00c034ed4,fffffff00c035198,fffffff00c013eb0,fffffff00c1903e0,fffffff00c665114
+
+QCOM USB LOSS overflow=0 contention=39 transport=0
+[bp t=7 cpu=5 s=1307] sysctl geometry ok
+[bp t=7 cpu=5 s=1308] sysctl oid name2oid
+[bp t=7 cpu=5 s=1309] sysctl handler done
+[bp t=7 cpu=5 s=1310] sysctl geometry ok
+[bp t=7 cpu=5 s=1311] sysctl oid osproductversion
+[bp t=7 cpu=5 s=1312] sysctl handler done
+[bp t=7 cpu=5 s=1313] sysctl geometry ok
+[bp t=7 cpu=5 s=1314] sysctl oid name2oid
+[bp t=7 cpu=5 s=1315] sysctl handler done
+[bp t=7 cpu=5 s=1316] sysctl geometry ok
+[bp t=7 cpu=5 s=1317] sysctl oid iossupportversion
+[bp t=7 cpu=5 s=1318] sysctl handler done
+[bp t=7 cpu=5 s=1319] sysctl geometry ok
+[bp t=7 cpu=5 s=1320] sysctl oid name2oid
+[bp t=7 cpu=5 s=1321] sysctl handler done
+[bp t=7 cpu=5 s=1322] sysctl geometry ok
+[bp t=7 cpu=5 s=1323] sysctl oid osproductversion
+[bp t=7 cpu=5 s=1324] sysctl handler done
+[bp t=7 cpu=5 s=1325] sysctl geometry ok
+[bp t=7 cpu=5 s=1326] sysctl oid name2oid
+[bp t=7 cpu=5 s=1327] sysctl handler done
+[bp t=7 cpu=5 s=1328] sysctl geometry ok
+[bp t=7 cpu=5 s=1329] sysctl oid osvariant_status
+[bp t=7 cpu=5 s=1330] sysctl handler done
+[bp t=7 cpu=5 s=1331] sysctl geometry ok
+[bp t=7 cpu=5 s=1332] sysctl oid name2oid
+[bp t=7 cpu=5 s=1333] sysctl handler done
+[bp t=7 cpu=5 s=1334] sysctl geometry ok
+[bp t=7 cpu=5 s=1335] sysctl oid ephemeral_storage
+[bp t=7 cpu=5 s=1336] sysctl handler done
+[bp t=7 cpu=5 s=1337] sysctl geometry ok
+[bp t=7 cpu=5 s=1338] sysctl oid pid
+[bp t=7 cpu=5 s=1339] sysctl handler done
+[bp t=7 cpu=5 s=1340] sysctl geometry ok
+[bp t=7 cpu=5 s=1341] sysctl oid name2oid
+[bp t=7 cpu=5 s=1342] sysctl handler done
+[bp t=7 cpu=5 s=1343] sysctl geometry ok
+[bp t=7 cpu=5 s=1344] sysctl oid bootargs
+[bp t=7 cpu=5 s=1345] sysctl handler done
+[bp t=7 cpu=5 s=1346] sysctl geometry ok
+[bp t=7 cpu=5 s=1347] sysctl oid bootargs
+[bp t=7 cpu=5 s=1348] sysctl handler done
+[bp t=7 cpu=5 s=1349] sysctl geometry ok
+[bp t=7 cpu=5 s=1350] sysctl oid name2oid
+[bp t=7 cpu=5 s=1351] sysctl handler done
+[bp t=7 cpu=5 s=1352] sysctl geometry ok
+[bp t=7 cpu=5 s=1353] sysctl oid bootargs
+[bp t=7 cpu=5 s=1354] sysctl handler done
+[bp t=7 cpu=5 s=1355] sysctl geometry ok
+[bp t=7 cpu=5 s=1356] sysctl oid bootargs
+[bp t=7 cpu=5 s=1357] sysctl handler done
+[bp t=7 cpu=5 s=1358] sysctl geometry ok
+[bp t=7 cpu=5 s=1359] sysctl oid name2oid
+[bp t=7 cpu=5 s=1360] sysctl handler done
+[bp t=7 cpu=5 s=1361] sysctl geometry ok
+[bp t=7 cpu=5 s=1362] sysctl oid bootargs
+[bp t=7 cpu=5 s=1363] sysctl handler done
+[bp t=7 cpu=5 s=1364] sysctl geometry ok
+[bp t=7 cpu=5 s=1365] sysctl oid bootargs
+[bp t=7 cpu=5 s=1366] sysctl handler done
+[bp t=7 cpu=5 s=1367] sysctl geometry ok
+[bp t=7 cpu=5 s=1368] sysctl oid name2oid
+[bp t=7 cpu=5 s=1369] sysctl handler done
+[bp t=7 cpu=5 s=1370] sysctl geometry ok
+[bp t=7 cpu=5 s=1371] sysctl oid bootargs
+[bp t=7 cpu=5 s=1372] sysctl handler done
+[bp t=7 cpu=5 s=1373] sysctl geometry ok
+[bp t=7 cpu=5 s=1374] sysctl oid bootargs
+[bp t=7 cpu=5 s=1375] sysctl handler done
+[bp t=7 cpu=5 s=1376] sysctl geometry ok
+[bp t=7 cpu=5 s=1377] sysctl oid name2oid
+[bp t=7 cpu=5 s=1378] sysctl handler done
+[bp t=7 cpu=5 s=1379] sysctl geometry ok
+[bp t=7 cpu=5 s=1380] sysctl oid bootargs
+[bp t=7 cpu=5 s=1381] sysctl handler done
+[bp t=7 cpu=5 s=1382] sysctl geometry ok
+[bp t=7 cpu=5 s=1383] sysctl oid bootargs
+[bp t=7 cpu=5 s=1384] sysctl handler done
+[bp t=7 cpu=5 s=1385] sysctl geometry ok
+[bp t=7 cpu=5 s=1386] sysctl oid name2oid
+[bp t=7 cpu=5 s=1387] sysctl handler done
+[bp t=7 cpu=5 s=1388] sysctl geometry ok
+[bp t=7 cpu=5 s=1389] sysctl oid bootargs
+[bp t=7 cpu=5 s=1390] sysctl handler done
+[bp t=7 cpu=5 s=1391] sysctl geometry ok
+[bp t=7 cpu=5 s=1392] sysctl oid bootargs
+[bp t=7 cpu=5 s=1393] sysctl handler done
+[bp t=7 cpu=5 s=1394] sysctl geometry ok
+[bp t=7 cpu=5 s=1395] sysctl oid name2oid
+[bp t=7 cpu=5 s=1396] sysctl handler done
+[bp t=7 cpu=5 s=1397] sysctl geometry ok
+[bp t=7 cpu=5 s=1398] sysctl oid bootargs
+[bp t=7 cpu=5 s=1399] sysctl handler done
+[bp t=7 cpu=5 s=1400] sysctl geometry ok
+[bp t=7 cpu=5 s=1401] sysctl oid bootargs
+[bp t=7 cpu=5 s=1402] sysctl handler done
+[bp t=7 cpu=5 s=1403] sysctl geometry ok
+[bp t=7 cpu=5 s=1404] sysctl oid name2oid
+[bp t=7 cpu=5 s=1405] sysctl handler done
+[bp t=7 cpu=5 s=1406] sysctl geometry ok
+[bp t=7 cpu=5 s=1407] sysctl oid bootargs
+[bp t=7 cpu=5 s=1408] sysctl handler done
+[bp t=7 cpu=5 s=1409] sysctl geometry ok
+[bp t=7 cpu=5 s=1410] sysctl oid bootargs
+[bp t=7 cpu=5 s=1411] sysctl handler done
+[bp t=7 cpu=5 s=1412] sysctl geometry ok
+[bp t=7 cpu=5 s=1413] sysctl oid name2oid
+[bp t=7 cpu=5 s=1414] sysctl handler done
+[bp t=7 cpu=5 s=1415] sysctl geometry ok
+[bp t=7 cpu=5 s=1416] sysctl oid bootargs
+[bp t=7 cpu=5 s=1417] sysctl handler done
+[bp t=7 cpu=5 s=1418] sysctl geometry ok
+[bp t=7 cpu=5 s=1419] sysctl oid bootargs
+[bp t=7 cpu=5 s=1420] sysctl handler done
+[bp t=7 cpu=5 s=1421] sysctl geometry ok
+[bp t=7 cpu=5 s=1422] sysctl oid name2oid
+[bp t=7 cpu=5 s=1423] sysctl handler done
+[bp t=7 cpu=5 s=1424] sysctl geometry ok
+[bp t=7 cpu=5 s=1425] sysctl oid bootargs
+[bp t=7 cpu=5 s=1426] sysctl handler done
+[bp t=7 cpu=5 s=1427] sysctl geometry ok
+[bp t=7 cpu=5 s=1428] sysctl oid bootargs
+[bp t=7 cpu=5 s=1429] sysctl handler done
+[bp t=7 cpu=5 s=1430] sysctl geometry ok
+[bp t=7 cpu=5 s=1431] sysctl oid name2oid
+[bp t=7 cpu=5 s=1432] sysctl handler done
+[bp t=7 cpu=5 s=1433] sysctl geometry ok
+[bp t=7 cpu=5 s=1434] sysctl oid bootargs
+[bp t=7 cpu=5 s=1435] sysctl handler done
+[bp t=7 cpu=5 s=1436] sysctl geometry ok
+[bp t=7 cpu=5 s=1437] sysctl oid bootargs
+[bp t=7 cpu=5 s=1438] sysctl handler done
+[bp t=7 cpu=5 s=1439] sysctl geometry ok
+[bp t=7 cpu=5 s=1440] sysctl oid name2oid
+[bp t=7 cpu=5 s=1441] sysctl handler done
+[bp t=7 cpu=5 s=1442] sysctl geometry ok
+[bp t=7 cpu=5 s=1443] sysctl oid bootargs
+[bp t=7 cpu=5 s=1444] sysctl handler done
+[bp t=7 cpu=5 s=1445] sysctl geometry ok
+[bp t=7 cpu=5 s=1446] sysctl oid bootargs
+[bp t=7 cpu=5 s=1447] sysctl handler done
+[bp t=7 cpu=5 s=1448] sysctl geometry ok
+[bp t=7 cpu=5 s=1449] sysctl oid name2oid
+[bp t=7 cpu=5 s=1450] sysctl handler done
+[bp t=7 cpu=5 s=1451] sysctl geometry ok
+[bp t=7 cpu=5 s=1452] sysctl oid bootargs
+[bp t=7 cpu=5 s=1453] sysctl handler done
+[bp t=7 cpu=5 s=1454] sysctl geometry ok
+[bp t=7 cpu=5 s=1455] sysctl oid bootargs
+[bp t=7 cpu=5 s=1456] sysctl handler done
+[bp t=7 cpu=5 s=1457] sysctl geometry ok
+[bp t=7 cpu=5 s=1458] sysctl oid name2oid
+[bp t=7 cpu=5 s=1459] sysctl handler done
+[bp t=7 cpu=5 s=1460] sysctl geometry ok
+[bp t=7 cpu=5 s=1461] sysctl oid bootargs
+[bp t=7 cpu=5 s=1462] sysctl handler done
+[bp t=7 cpu=5 s=1463] sysctl geometry ok
+[bp t=7 cpu=5 s=1464] sysctl oid bootargs
+[bp t=7 cpu=5 s=1465] sysctl handler done
+[bp t=7 cpu=5 s=1466] sysctl geometry ok
+[bp t=7 cpu=5 s=1467] sysctl oid name2oid
+[bp t=7 cpu=5 s=1468] sysctl handler done
+[bp t=7 cpu=5 s=1469] sysctl geometry ok
+[bp t=7 cpu=5 s=1470] sysctl oid bootargs
+[bp t=7 cpu=5 s=1471] sysctl handler done
+[bp t=7 cpu=5 s=1472] sysctl geometry ok
+[bp t=7 cpu=5 s=1473] sysctl oid bootargs
+[bp t=7 cpu=5 s=1474] sysctl handler done
+[bp t=7 cpu=5 s=1475] sysctl geometry ok
+[bp t=7 cpu=5 s=1476] sysctl oid name2oid
+[bp t=7 cpu=5 s=1477] sysctl handler done
+[bp t=7 cpu=5 s=1478] sysctl geometry ok
+[bp t=7 cpu=5 s=1479] sysctl oid bootargs
+[bp t=7 cpu=5 s=1480] sysctl handler done
+[bp t=7 cpu=5 s=1481] sysctl geometry ok
+[bp t=7 cpu=5 s=1482] sysctl oid bootargs
+[bp t=7 cpu=5 s=1483] sysctl handler done
+[bp t=7 cpu=5 s=1484] sysctl geometry ok
+[bp t=7 cpu=5 s=1485] sysctl oid name2oid
+[bp t=7 cpu=5 s=1486] sysctl handler done
+[bp t=7 cpu=5 s=1487] sysctl geometry ok
+[bp t=7 cpu=5 s=1488] sysctl oid bootargs
+[bp t=7 cpu=5 s=1489] sysctl handler done
+[bp t=7 cpu=5 s=1490] sysctl geometry ok
+[bp t=7 cpu=5 s=1491] sysctl oid bootargs
+[bp t=7 cpu=5 s=1492] sysctl handler done
+[bp t=7 cpu=5 s=1493] sysctl geometry ok
+[bp t=7 cpu=5 s=1494] sysctl oid name2oid
+[bp t=7 cpu=5 s=1495] sysctl handler done
+[bp t=7 cpu=5 s=1496] sysctl geometry ok
+[bp t=7 cpu=5 s=1497] sysctl oid bootargs
+[bp t=7 cpu=5 s=1498] sysctl handler done
+[bp t=7 cpu=5 s=1499] sysctl geometry ok
+[bp t=7 cpu=5 s=1500] sysctl oid bootargs
+[bp t=7 cpu=5 s=1501] sysctl handler done
+[bp t=7 cpu=5 s=1502] sysctl geometry ok
+[bp t=7 cpu=5 s=1503] sysctl oid name2oid
+[bp t=7 cpu=5 s=1504] sysctl handler done
+[bp t=7 cpu=5 s=1505] sysctl geometry ok
+[bp t=7 cpu=5 s=1506] sysctl oid bootargs
+[bp t=7 cpu=5 s=1507] sysctl handler done
+[bp t=7 cpu=5 s=1508] sysctl geometry ok
+[bp t=7 cpu=5 s=1509] sysctl oid bootargs
+[bp t=7 cpu=5 s=1510] sysctl handler done
+[bp t=7 cpu=5 s=1511] sysctl geometry ok
+[bp t=7 cpu=5 s=1512] sysctl oid name2oid
+[bp t=7 cpu=5 s=1513] sysctl handler done
+[bp t=7 cpu=5 s=1514] sysctl geometry ok
+[bp t=7 cpu=5 s=1515] sysctl oid bootargs
+[bp t=7 cpu=5 s=1516] sysctl handler done
+[bp t=7 cpu=5 s=1517] sysctl geometry ok
+[bp t=7 cpu=5 s=1518] sysctl oid bootargs
+[bp t=7 cpu=5 s=1519] sysctl handler done
+[bp t=7 cpu=5 s=1520] sysctl geometry ok
+[bp t=7 cpu=5 s=1521] sysctl oid name2oid
+[bp t=7 cpu=5 s=1522] sysctl handler done
+[bp t=7 cpu=5 s=1523] sysctl geometry ok
+[bp t=7 cpu=5 s=1524] sysctl oid bootargs
+[bp t=7 cpu=5 s=1525] sysctl handler done
+[bp t=7 cpu=5 s=1526] sysctl geometry ok
+[bp t=7 cpu=5 s=1527] sysctl oid bootargs
+[bp t=7 cpu=5 s=1528] sysctl handler done
+[bp t=7 cpu=5 s=1529] sysctl geometry ok
+[bp t=7 cpu=5 s=1530] sysctl oid name2oid
+[bp t=7 cpu=5 s=1531] sysctl handler done
+[bp t=7 cpu=5 s=1532] sysctl geometry ok
+[bp t=7 cpu=5 s=1533] sysctl oid bootargs
+[bp t=7 cpu=5 s=1534] sysctl handler done
+[bp t=7 cpu=5 s=1535] sysctl geometry ok
+[bp t=7 cpu=5 s=1536] sysctl oid bootargs
+[bp t=7 cpu=5 s=1537] sysctl handler done
+[bp t=7 cpu=5 s=1538] sysctl geometry ok
+[bp t=7 cpu=5 s=1539] sysctl oid name2oid
+[bp t=7 cpu=5 s=1540] sysctl handler done
+[bp t=7 cpu=5 s=1541] sysctl geometry ok
+[bp t=7 cpu=5 s=1542] sysctl oid bootargs
+[bp t=7 cpu=5 s=1543] sysctl handler done
+[bp t=7 cpu=5 s=1544] sysctl geometry ok
+[bp t=7 cpu=5 s=1545] sysctl oid bootargs
+[bp t=7 cpu=5 s=1546] sysctl handler done
+[bp t=7 cpu=5 s=1547] sysctl geometry ok
+[bp t=7 cpu=5 s=1548] sysctl oid name2oid
+[bp t=7 cpu=5 s=1549] sysctl handler done
+[bp t=7 cpu=5 s=1550] sysctl geometry ok
+[bp t=7 cpu=5 s=1551] sysctl oid bootargs
+[bp t=7 cpu=5 s=1552] sysctl handler done
+[bp t=7 cpu=5 s=1553] sysctl geometry ok
+[bp t=7 cpu=5 s=1554] sysctl oid bootargs
+[bp t=7 cpu=5 s=1555] sysctl handler done
+[bp t=7 cpu=3 s=1556] sysctl geometry ok
+[bp t=7 cpu=3 s=1557] sysctl oid name2oid
+[bp t=7 cpu=3 s=1558] sysctl handler done
+[bp t=7 cpu=3 s=1559] sysctl geometry ok
+[bp t=7 cpu=3 s=1560] sysctl oid lockdown_mode_state
+[bp t=7 cpu=3 s=1561] sysctl handler done
+[bp t=7 cpu=3 s=1562] sysctl geometry ok
+[bp t=7 cpu=3 s=1563] sysctl oid name2oid
+[bp t=7 cpu=3 s=1564] sysctl handler done
+[bp t=7 cpu=3 s=1565] sysctl geometry ok
+[bp t=7 cpu=3 s=1566] sysctl oid bootargs
+[bp t=7 cpu=3 s=1567] sysctl handler done
+[bp t=7 cpu=3 s=1568] sysctl geometry ok
+[bp t=7 cpu=3 s=1569] sysctl oid name2oid
+[bp t=7 cpu=3 s=1570] sysctl handler done
+[bp t=7 cpu=3 s=1571] sysctl geometry ok
+[bp t=7 cpu=3 s=1572] sysctl oid bootargs
+[bp t=7 cpu=3 s=1573] sysctl handler done
+[bp t=7 cpu=3 s=1574] sysctl geometry ok
+[bp t=7 cpu=3 s=1575] sysctl oid name2oid
+[bp t=7 cpu=3 s=1576] sysctl handler done
+[bp t=7 cpu=3 s=1577] sysctl geometry ok
+[bp t=7 cpu=3 s=1578] sysctl oid osproductversion
+[bp t=7 cpu=3 s=1579] sysctl handler done
+[bp t=7 cpu=3 s=1580] sysctl geometry ok
+[bp t=7 cpu=3 s=1581] sysctl oid name2oid
+[bp t=7 cpu=3 s=1582] sysctl handler done
+[bp t=7 cpu=3 s=1583] sysctl geometry ok
+[bp t=7 cpu=3 s=1584] sysctl oid iossupportversion
+[bp t=7 cpu=3 s=1585] sysctl handler done
+[bp t=7 cpu=3 s=1586] sysctl geometry ok
+[bp t=7 cpu=3 s=1587] sysctl oid name2oid
+[bp t=7 cpu=3 s=1588] sysctl handler done
+[bp t=7 cpu=3 s=1589] sysctl geometry ok
+[bp t=7 cpu=3 s=1590] sysctl oid osproductversion
+[bp t=7 cpu=3 s=1591] sysctl handler done
+[bp t=7 cpu=3 s=1592] sysctl geometry ok
+[bp t=7 cpu=3 s=1593] sysctl oid name2oid
+[bp t=7 cpu=3 s=1594] sysctl handler done
+[bp t=7 cpu=3 s=1595] sysctl geometry ok
+[bp t=7 cpu=3 s=1596] sysctl oid osvariant_status
+[bp t=7 cpu=3 s=1597] sysctl handler done
+[bp t=7 cpu=3 s=1598] sysctl geometry ok
+[bp t=7 cpu=3 s=1599] sysctl oid name2oid
+[bp t=7 cpu=3 s=1600] sysctl handler done
+[bp t=7 cpu=3 s=1601] sysctl geometry ok
+[bp t=7 cpu=3 s=1602] sysctl oid ephemeral_storage
+[bp t=7 cpu=3 s=1603] sysctl handler done
+[bp t=7 cpu=3 s=1604] sysctl geometry ok
+[bp t=7 cpu=3 s=1605] sysctl oid pid
+[bp t=7 cpu=3 s=1606] sysctl handler done
+[bp t=7 cpu=3 s=1607] sysctl geometry ok
+[bp t=7 cpu=3 s=1608] sysctl oid name2oid
+[bp t=7 cpu=3 s=1609] sysctl handler done
+[bp t=7 cpu=3 s=1610] sysctl geometry ok
+[bp t=7 cpu=3 s=1611] sysctl oid bootargs
+[bp t=7 cpu=3 s=1612] sysctl handler done
+[bp t=7 cpu=3 s=1613] sysctl geometry ok
+[bp t=7 cpu=3 s=1614] sysctl oid bootargs
+[bp t=7 cpu=3 s=1615] sysctl handler done
+[bp t=7 cpu=3 s=1616] sysctl geometry ok
+[bp t=7 cpu=3 s=1617] sysctl oid name2oid
+[bp t=7 cpu=3 s=1618] sysctl handler done
+[bp t=7 cpu=3 s=1619] sysctl geometry ok
+[bp t=7 cpu=3 s=1620] sysctl oid bootargs
+[bp t=7 cpu=3 s=1621] sysctl handler done
+[bp t=7 cpu=3 s=1622] sysctl geometry ok
+[bp t=7 cpu=3 s=1623] sysctl oid bootargs
+[bp t=7 cpu=3 s=1624] sysctl handler done
+[bp t=7 cpu=3 s=1625] sysctl geometry ok
+[bp t=7 cpu=3 s=1626] sysctl oid name2oid
+[bp t=7 cpu=3 s=1627] sysctl handler done
+[bp t=7 cpu=3 s=1628] sysctl geometry ok
+[bp t=7 cpu=3 s=1629] sysctl oid bootargs
+[bp t=7 cpu=3 s=1630] sysctl handler done
+[bp t=7 cpu=3 s=1631] sysctl geometry ok
+[bp t=7 cpu=3 s=1632] sysctl oid bootargs
+[bp t=7 cpu=3 s=1633] sysctl handler done
+[bp t=7 cpu=3 s=1634] sysctl geometry ok
+[bp t=7 cpu=3 s=1635] sysctl oid name2oid
+[bp t=7 cpu=3 s=1636] sysctl handler done
+[bp t=7 cpu=3 s=1637] sysctl geometry ok
+[bp t=7 cpu=3 s=1638] sysctl oid bootargs
+[bp t=7 cpu=3 s=1639] sysctl handler done
+[bp t=7 cpu=3 s=1640] sysctl geometry ok
+[bp t=7 cpu=3 s=1641] sysctl oid bootargs
+[bp t=7 cpu=3 s=1642] sysctl handler done
+[bp t=7 cpu=3 s=1643] sysctl geometry ok
+[bp t=7 cpu=3 s=1644] sysctl oid name2oid
+[bp t=7 cpu=3 s=1645] sysctl handler done
+[bp t=7 cpu=3 s=1646] sysctl geometry ok
+[bp t=7 cpu=3 s=1647] sysctl oid bootargs
+[bp t=7 cpu=3 s=1648] sysctl handler done
+[bp t=7 cpu=3 s=1649] sysctl geometry ok
+[bp t=7 cpu=3 s=1650] sysctl oid bootargs
+[bp t=7 cpu=3 s=1651] sysctl handler done
+[bp t=7 cpu=3 s=1652] sysctl geometry ok
+[bp t=7 cpu=3 s=1653] sysctl oid name2oid
+[bp t=7 cpu=3 s=1654] sysctl handler done
+[bp t=7 cpu=3 s=1655] sysctl geometry ok
+[bp t=7 cpu=3 s=1656] sysctl oid bootargs
+[bp t=7 cpu=3 s=1657] sysctl handler done
+[bp t=7 cpu=3 s=1658] sysctl geometry ok
+[bp t=7 cpu=3 s=1659] sysctl oid bootargs
+[bp t=7 cpu=3 s=1660] sysctl handler done
+[bp t=7 cpu=3 s=1661] sysctl geometry ok
+[bp t=7 cpu=3 s=1662] sysctl oid name2oid
+[bp t=7 cpu=3 s=1663] sysctl handler done
+[bp t=7 cpu=3 s=1664] sysctl geometry ok
+[bp t=7 cpu=3 s=1665] sysctl oid osenvironment
+[bp t=7 cpu=3 s=1666] sysctl handler done
+[bp t=7 cpu=3 s=1667] sysctl geometry ok
+[bp t=7 cpu=3 s=1668] sysctl oid name2oid
+[bp t=7 cpu=3 s=1669] sysctl handler done
+[bp t=7 cpu=3 s=1670] sysctl geometry ok
+[bp t=7 cpu=3 s=1671] sysctl oid bootargs
+[bp t=7 cpu=3 s=1672] sysctl handler done
+[bp t=7 cpu=3 s=1673] sysctl geometry ok
+[bp t=7 cpu=3 s=1674] sysctl oid bootargs
+[bp t=7 cpu=3 s=1675] sysctl handler done
+[bp t=7 cpu=3 s=1676] sysctl geometry ok
+[bp t=7 cpu=3 s=1677] sysctl oid name2oid
+[bp t=7 cpu=3 s=1678] sysctl handler done
+[bp t=7 cpu=3 s=1679] sysctl geometry ok
+[bp t=7 cpu=3 s=1680] sysctl oid bootuuid
+[bp t=7 cpu=3 s=1681] sysctl handler done
+[bp t=7 cpu=3 s=1682] sysctl geometry ok
+[bp t=7 cpu=3 s=1683] sysctl oid name2oid
+[bp t=7 cpu=3 s=1684] sysctl handler done
+[bp t=7 cpu=3 s=1685] sysctl geometry ok
+[bp t=7 cpu=3 s=1686] sysctl oid bootargs
+[bp t=7 cpu=3 s=1687] sysctl handler done
+[bp t=7 cpu=3 s=1688] sysctl geometry ok
+[bp t=7 cpu=3 s=1689] sysctl oid bootargs
+[bp t=7 cpu=3 s=1690] sysctl handler done
+[bp t=7 cpu=3 s=1691] sysctl geometry ok
+[bp t=7 cpu=3 s=1692] sysctl oid name2oid
+[bp t=7 cpu=3 s=1693] sysctl handler done
+[bp t=7 cpu=3 s=1694] sysctl geometry ok
+[bp t=7 cpu=3 s=1695] sysctl oid bootargs
+[bp t=7 cpu=3 s=1696] sysctl handler done
+[bp t=7 cpu=3 s=1697] sysctl geometry ok
+[bp t=7 cpu=3 s=1698] sysctl oid bootargs
+[bp t=7 cpu=3 s=1699] sysctl handler done
+[bp t=7 cpu=3 s=1700] sysctl geometry ok
+[bp t=7 cpu=3 s=1701] sysctl oid name2oid
+[bp t=7 cpu=3 s=1702] sysctl handler done
+[bp t=7 cpu=3 s=1703] sysctl geometry ok
+[bp t=7 cpu=3 s=1704] sysctl oid bootargs
+[bp t=7 cpu=3 s=1705] sysctl handler done
+[bp t=7 cpu=3 s=1706] sysctl geometry ok
+[bp t=7 cpu=3 s=1707] sysctl oid bootargs
+[bp t=7 cpu=3 s=1708] sysctl handler done
+[bp t=7 cpu=3 s=1709] sysctl geometry ok
+[bp t=7 cpu=3 s=1710] sysctl oid name2oid
+[bp t=7 cpu=3 s=1711] sysctl handler done
+[bp t=7 cpu=3 s=1712] sysctl geometry ok
+[bp t=7 cpu=3 s=1713] sysctl oid bootargs
+[bp t=7 cpu=3 s=1714] sysctl handler done
+[bp t=7 cpu=3 s=1715] sysctl geometry ok
+[bp t=7 cpu=3 s=1716] sysctl oid bootargs
+[bp t=7 cpu=3 s=1717] sysctl handler done
+[bp t=7 cpu=3 s=1718] sysctl geometry ok
+[bp t=7 cpu=3 s=1719] sysctl oid name2oid
+[bp t=7 cpu=3 s=1720] sysctl handler done
+[bp t=7 cpu=3 s=1721] sysctl geometry ok
+[bp t=7 cpu=3 s=1722] sysctl oid bootargs
+[bp t=7 cpu=3 s=1723] sysctl handler done
+[bp t=7 cpu=3 s=1724] sysctl geometry ok
+[bp t=7 cpu=3 s=1725] sysctl oid bootargs
+[bp t=7 cpu=3 s=1726] sysctl handler done
+[bp t=7 cpu=3 s=1727] sysctl geometry ok
+[bp t=7 cpu=3 s=1728] sysctl oid name2oid
+[bp t=7 cpu=3 s=1729] sysctl handler done
+[bp t=7 cpu=3 s=1730] sysctl geometry ok
+[bp t=7 cpu=3 s=1731] sysctl oid bootargs
+[bp t=7 cpu=3 s=1732] sysctl handler done
+[bp t=7 cpu=3 s=1733] sysctl geometry ok
+[bp t=7 cpu=3 s=1734] sysctl oid bootargs
+[bp t=7 cpu=3 s=1735] sysctl handler done
+[bp t=7 cpu=3 s=1736] sysctl geometry ok
+[bp t=7 cpu=3 s=1737] sysctl oid name2oid
+[bp t=7 cpu=3 s=1738] sysctl handler done
+[bp t=7 cpu=3 s=1739] sysctl geometry ok
+[bp t=7 cpu=3 s=1740] sysctl oid memsize
+[bp t=7 cpu=3 s=1741] sysctl handler done
+[bp t=7 cpu=3 s=1742] sysctl geometry ok
+[bp t=7 cpu=3 s=1743] sysctl oid name2oid
+[bp t=7 cpu=3 s=1744] sysctl handler done
+[bp t=7 cpu=3 s=1745] sysctl geometry ok
+[bp t=7 cpu=3 s=1746] sysctl oid osenvironment
+[bp t=7 cpu=3 s=1747] sysctl handler done
+TimeSyncTime is mach_absolute_time nanoseconds
+[hb] t=126.896 tn=126896 tick=173 beat=1 cpu=0 poll=1608 step=5 dtr=1 cfg=1 pnd=0 tx=0 ovf=39 ctn=39 mll=0 mrt=1 ip=357 io=0
+
+SXNU1R 9783ec732c514d91 00000001 PING OK rx=46 rxo=0 tx=0 poll=1649 7913d4ca
+[bp t=8 cpu=4 s=1748] p1 mtrap 24 n137
+[bp t=8 cpu=4 s=1749] p1 mtrap 25 n138
+[bp t=8 cpu=4 s=1750] p1 syscall 194 n499
+[bp t=8 cpu=4 s=1751] p1 mtrap 19 n139
+[bp t=8 cpu=4 s=1752] p1 syscall 361 n500
+P1 BLOCK n=18 cpu=4 why=0 taken=18 age_s=0 ev=0000000000000000 bt=fffffff00baf1838,fffffff00bb1a7a0,fffffff00bb1f2e0,fffffff00ba9fc14,fffffff00bcbdd4c,fffffff00bcbdf2c
+[hb] t=127.901 tn=127901 tick=350 beat=2 cpu=0 poll=1785 step=5 dtr=1 cfg=1 pnd=0 tx=0 ovf=39 ctn=39 mll=0 mrt=1 ip=357 io=0
+[hb] t=128.905 tn=128905 tick=527 beat=3 cpu=0 poll=1962 step=5 dtr=1 cfg=1 pnd=0 tx=0 ovf=39 ctn=39 mll=0 mrt=1 ip=357 io=0
+
+SXNU1R 9783ec732c514d91 00000002 STATUS OK usb=5 er=0 rx=48 rxo=0 tx=0 bp=0 bo=0 poll=2002 ev=1 gen=1 rej=0 25296455
+[hb] t=129.911 tn=129911 tick=704 beat=4 cpu=0 poll=2139 step=5 dtr=1 cfg=1 pnd=0 tx=0 ovf=39 ctn=39 mll=0 mrt=1 ip=357 io=0
+[hb] t=130.916 tn=130916 tick=881 beat=5 cpu=0 poll=2316 step=5 dtr=1 cfg=1 pnd=0 tx=0 ovf=39 ctn=39 mll=0 mrt=1 ip=357 io=0
+[hb] t=131.921 tn=131921 tick=1058 beat=6 cpu=0 poll=2493 step=5 dtr=1 cfg=1 pnd=0 tx=0 ovf=39 ctn=39 mll=0 mrt=1 ip=357 io=0
+P1 HOLD n=18 cpu=4 why=0 taken=18 age_s=5 ev=0000000000000000 bt=fffffff00baf1838,fffffff00bb1a7a0,fffffff00bb1f2e0,fffffff00ba9fc14,fffffff00bcbdd4c,fffffff00bcbdf2c
+[hb] t=132.927 tn=132927 tick=1235 beat=7 cpu=0 poll=2670 step=5 dtr=1 cfg=1 pnd=0 tx=0 ovf=39 ctn=39 mll=0 mrt=1 ip=357 io=0
+[hb] t=133.932 tn=133932 tick=1412 beat=8 cpu=0 poll=2847 step=5 dtr=1 cfg=1 pnd=0 tx=0 ovf=39 ctn=39 mll=0 mrt=1 ip=357 io=0
+[hb] t=134.937 tn=134937 tick=1589 beat=9 cpu=0 poll=3024 step=5 dtr=1 cfg=1 pnd=0 tx=0 ovf=39 ctn=39 mll=0 mrt=1 ip=357 io=0
+[hb] t=135.942 tn=135942 tick=1766 beat=10 cpu=0 poll=3201 step=5 dtr=1 cfg=1 pnd=0 tx=0 ovf=39 ctn=39 mll=0 mrt=1 ip=357 io=0
+[hb] t=136.947 tn=136947 tick=1943 beat=11 cpu=0 poll=3378 step=5 dtr=1 cfg=1 pnd=0 tx=0 ovf=39 ctn=39 mll=0 mrt=1 ip=357 io=0
+[hb] t=137.951 tn=137951 tick=2120 beat=12 cpu=0 poll=3555 step=5 dtr=1 cfg=1 pnd=0 tx=0 ovf=39 ctn=39 mll=0 mrt=1 ip=357 io=0
+[hb] t=138.954 tn=138954 tick=2297 beat=13 cpu=0 poll=3732 step=5 dtr=1 cfg=1 pnd=0 tx=0 ovf=39 ctn=39 mll=0 mrt=1 ip=357 io=0
+[hb] t=139.957 tn=139957 tick=2474 beat=14 cpu=0 poll=3909 step=5 dtr=1 cfg=1 pnd=0 tx=0 ovf=39 ctn=39 mll=0 mrt=1 ip=357 io=0
+[hb] t=140.961 tn=140961 tick=2651 beat=15 cpu=0 poll=4086 step=5 dtr=1 cfg=1 pnd=0 tx=0 ovf=39 ctn=39 mll=0 mrt=1 ip=357 io=0
+[hb] t=141.966 tn=141966 tick=2828 beat=16 cpu=0 poll=4263 step=5 dtr=1 cfg=1 pnd=0 tx=0 ovf=39 ctn=39 mll=0 mrt=1 ip=357 io=0
+[hb] t=142.970 tn=142970 tick=3005 beat=17 cpu=0 poll=4440 step=5 dtr=1 cfg=1 pnd=0 tx=0 ovf=39 ctn=39 mll=0 mrt=1 ip=357 io=0
+[hb] t=143.973 tn=143973 tick=3182 beat=18 cpu=0 poll=4617 step=5 dtr=1 cfg=1 pnd=0 tx=0 ovf=39 ctn=39 mll=0 mrt=1 ip=357 io=0
+[hb] t=144.977 tn=144977 tick=3359 beat=19 cpu=0 poll=4794 step=5 dtr=1 cfg=1 pnd=0 tx=0 ovf=39 ctn=39 mll=0 mrt=1 ip=357 io=0
+[hb] t=145.981 tn=145981 tick=3536 beat=20 cpu=0 poll=4971 step=5 dtr=1 cfg=1 pnd=0 tx=0 ovf=39 ctn=39 mll=0 mrt=1 ip=357 io=0
+[hb] t=146.986 tn=146986 tick=3713 beat=21 cpu=0 poll=5148 step=5 dtr=1 cfg=1 pnd=0 tx=0 ovf=39 ctn=39 mll=0 mrt=1 ip=357 io=0
+[hb] t=147.990 tn=147990 tick=3890 beat=22 cpu=0 poll=5325 step=5 dtr=1 cfg=1 pnd=0 tx=0 ovf=39 ctn=39 mll=0 mrt=1 ip=357 io=0
+[hb] t=148.994 tn=148994 tick=4067 beat=23 cpu=0 poll=5502 step=5 dtr=1 cfg=1 pnd=0 tx=0 ovf=39 ctn=39 mll=0 mrt=1 ip=357 io=0
+[hb] t=149.999 tn=149999 tick=4244 beat=24 cpu=0 poll=5679 step=5 dtr=1 cfg=1 pnd=0 tx=0 ovf=39 ctn=39 mll=0 mrt=1 ip=357 io=0
+[hb] t=151.003 tn=151003 tick=4421 beat=25 cpu=0 poll=5856 step=5 dtr=1 cfg=1 pnd=0 tx=0 ovf=39 ctn=39 mll=0 mrt=1 ip=357 io=0
+
+SXNU1R 9783ec732c514d91 00000003 REBOOT-FASTBOOT OK state=queued 6c4a0584
